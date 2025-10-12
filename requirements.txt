@@ -1,0 +1,5 @@
+python-dotenv
+requests
+pandas
+google-cloud-bigquery
+google-auth
