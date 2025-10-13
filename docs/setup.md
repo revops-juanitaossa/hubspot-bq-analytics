@@ -10,23 +10,10 @@ HUBSPOT_API_KEY=your_hubspot_private_app_token
 GCP_PROJECT_ID=revops-lab
 BQ_DATASET=hubspot_analytics
 GOOGLE_APPLICATION_CREDENTIALS=./secrets/revops-lab-<your-key>.json
-⚠️ Important: The .env file is never committed to GitHub.
-Instead, a public .env.example is provided as a template for others to replicate your setup safely.
-
-💡 Why this setup?
-
-Keeps API credentials private and out of version control.
-
-Allows collaborators to create their own secure .env without changing code.
-
-Works seamlessly with GitHub Codespaces or local environments.
 
 ## ⚙️ How the project loads credentials
 from dotenv import load_dotenv
 load_dotenv(dotenv_path='.env')
-
-This explicitly loads the .env file from the project root.
-Without dotenv_path, Python only searches the working directory — which caused earlier connection errors when running scripts from /src.
 
 ## 🧰 Virtual environment
 
