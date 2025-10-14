@@ -11,11 +11,10 @@ HEADERS = {"Authorization": f"Bearer {TOKEN}"}
 OUTDIR = pathlib.Path("data/raw")
 OUTDIR.mkdir(parents=True, exist_ok=True)
 
-# Choose which properties to pull (adjust as needed)
 PROPS = {
     "contacts": ["firstname","lastname","email","phone","lifecyclestage","company","jobtitle","country"],
     "companies": ["name","domain","industry","phone","city","state"],
-    "deals": ["dealname","amount","pipeline","dealstage","closedate"]
+    "deals": ["dealname","amount","pipeline","dealstage","closedate","createdate","hs_deal_stage_probability","hs_forecast_probability"]
 }
 
 def fetch_all(object_name: str, props: list[str], limit=100):
