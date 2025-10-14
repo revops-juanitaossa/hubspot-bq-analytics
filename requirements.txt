@@ -3,3 +3,6 @@ requests
 pandas
 google-cloud-bigquery
 google-auth
+db-dtypes
+pyarrow
+pandas-gbqgoogle-cloud-bigquery-storage
