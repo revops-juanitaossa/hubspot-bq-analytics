@@ -1,7 +1,7 @@
 # RevOps / DataOps Analytics Pipeline Template
 
 ### 🚀 Goal
-Use this template to automate CRM or sales data extraction, centralize it in a data warehouse (e.g., **BigQuery**, **Snowflake**, or **Postgres**), and analyze key RevOps metrics such as:
+Automate CRM or sales data extraction, centralize it in a data warehouse, and analyze key RevOps metrics such as:
 - **Year-over-Year (YOY) weighted revenue**
 - **Lifecycle stage conversions**
 - **Sales velocity and funnel performance**
@@ -10,7 +10,7 @@ Use this template to automate CRM or sales data extraction, centralize it in a d
 ---
 
 ### 🏗️ Architecture Overview
-*(Add or edit your own diagram in `/docs`)*
+WIP
 
 ---
 
@@ -33,19 +33,19 @@ Use this template to automate CRM or sales data extraction, centralize it in a d
 
 ---
 
-### ⚙️ Tools & Stack (example)
+### ⚙️ Tools & Stack
 - **Python** (pandas, requests, SQLAlchemy)
-- **APIs:** HubSpot, Salesforce, Apollo, Pipedrive, etc.
-- **Data Warehouse:** BigQuery, Snowflake, PostgreSQL
-- **Notebooks:** Jupyter / Colab
-- **Visualization:** Looker Studio, Tableau, Power BI
+- **APIs:** HubSpot, 
+- **Data Warehouse:** BigQuery
+- **Notebooks:** Jupyter
+- **Visualization:** Looker Studio
 - **CI/CD:** GitHub Actions
 
 ---
 
-### 🧩 Roadmap (customize per project)
+### 🧩 Roadmap
 - [ ] Connect to CRM or API source  
-- [ ] Extract and transform sales data  
+- [ ] Extract sales data 
 - [ ] Load to warehouse  
 - [ ] Build metric models (YOY, velocity, conversion)  
 - [ ] Visualize metrics  
