@@ -1,8 +1,10 @@
 python-dotenv
 requests
 pandas
+numpy
 google-cloud-bigquery
 google-auth
 db-dtypes
 pyarrow
-pandas-gbqgoogle-cloud-bigquery-storage
+pandas-gbq
+google-cloud-bigquery-storage

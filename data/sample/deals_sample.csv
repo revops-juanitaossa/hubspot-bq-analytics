@@ -1,0 +1,801 @@
+deal_id,deal_name,company_id,primary_contact_id,stage,amount,probability,weighted_amount,product,source,created_at,expected_close_date
+D50000,Core Platform Deal 0,C1131,P10390,Qualified,2000.0,0.3,600.0,Core Platform,Inbound,2023-09-03,2023-12-10
+D50001,Premium Support Deal 1,C1002,P10174,Discovery,2000.0,0.15,300.0,Premium Support,Outbound,2024-02-18,2024-06-14
+D50002,Premium Support Deal 2,C1065,P10165,New,2000.0,0.05,100.0,Premium Support,Inbound,2023-11-05,2024-01-30
+D50003,AI Module Deal 3,C1029,P10146,New,2000.0,0.05,100.0,AI Module,Inbound,2024-07-21,2024-09-14
+D50004,AI Module Deal 4,C1121,P10051,Proposal,2000.0,0.5,1000.0,AI Module,Event,2023-04-23,2023-05-28
+D50005,Analytics Add-on Deal 5,C1010,P10234,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Event,2023-06-23,2023-08-07
+D50006,Analytics Add-on Deal 6,C1099,P10274,Discovery,2000.0,0.15,300.0,Analytics Add-on,Inbound,2024-09-02,2024-11-30
+D50007,Implementation Deal 7,C1105,P10589,New,2000.0,0.05,100.0,Implementation,Outbound,2023-06-13,2023-07-24
+D50008,Core Platform Deal 8,C1194,P10023,New,2000.0,0.05,100.0,Core Platform,Partner,2023-10-21,2024-02-02
+D50009,Analytics Add-on Deal 9,C1161,P10055,Closed Won,2000.0,1.0,2000.0,Analytics Add-on,Outbound,2025-05-27,2025-06-13
+D50010,AI Module Deal 10,C1020,P10405,Qualified,2000.0,0.3,600.0,AI Module,Outbound,2024-05-28,2024-08-28
+D50011,Premium Support Deal 11,C1039,P10177,Qualified,2000.0,0.3,600.0,Premium Support,Referral,2023-05-15,2023-08-16
+D50012,Implementation Deal 12,C1105,P10004,New,2000.0,0.05,100.0,Implementation,Event,2024-10-10,2025-01-09
+D50013,Analytics Add-on Deal 13,C1047,P10087,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Event,2024-07-15,2024-08-19
+D50014,Premium Support Deal 14,C1067,P10363,Qualified,2000.0,0.3,600.0,Premium Support,Outbound,2024-04-19,2024-06-06
+D50015,Premium Support Deal 15,C1093,P10244,Discovery,2000.0,0.15,300.0,Premium Support,Inbound,2024-05-17,2024-07-03
+D50016,Analytics Add-on Deal 16,C1170,P10372,New,2000.0,0.05,100.0,Analytics Add-on,Event,2023-07-10,2023-10-27
+D50017,Core Platform Deal 17,C1115,P10033,Qualified,2000.0,0.3,600.0,Core Platform,Inbound,2024-06-11,2024-10-05
+D50018,Core Platform Deal 18,C1084,P10039,Negotiation,2000.0,0.7,1400.0,Core Platform,Referral,2025-01-19,2025-04-01
+D50019,Implementation Deal 19,C1128,P10266,Closed Won,2000.0,1.0,2000.0,Implementation,Inbound,2023-10-10,2024-01-05
+D50020,Core Platform Deal 20,C1101,P10510,Proposal,2000.0,0.5,1000.0,Core Platform,Outbound,2023-09-14,2023-10-16
+D50021,Implementation Deal 21,C1035,P10450,Proposal,2000.0,0.5,1000.0,Implementation,Outbound,2023-10-03,2024-01-12
+D50022,AI Module Deal 22,C1165,P10547,New,2000.0,0.05,100.0,AI Module,Inbound,2024-04-15,2024-06-21
+D50023,Analytics Add-on Deal 23,C1162,P10332,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Event,2024-05-27,2024-09-01
+D50024,Premium Support Deal 24,C1106,P10068,Proposal,2000.0,0.5,1000.0,Premium Support,Inbound,2023-08-01,2023-11-14
+D50025,Implementation Deal 25,C1134,P10275,Discovery,2000.0,0.15,300.0,Implementation,Event,2023-03-18,2023-05-30
+D50026,Core Platform Deal 26,C1025,P10452,Closed Won,2000.0,1.0,2000.0,Core Platform,Event,2023-08-18,2023-11-20
+D50027,Implementation Deal 27,C1044,P10167,Discovery,2000.0,0.15,300.0,Implementation,Outbound,2023-08-20,2023-11-20
+D50028,Implementation Deal 28,C1086,P10376,Discovery,2000.0,0.15,300.0,Implementation,Referral,2024-05-28,2024-08-07
+D50029,Core Platform Deal 29,C1052,P10107,Proposal,2000.0,0.5,1000.0,Core Platform,Inbound,2024-03-20,2024-06-21
+D50030,Core Platform Deal 30,C1135,P10201,Proposal,2000.0,0.5,1000.0,Core Platform,Referral,2024-01-09,2024-04-01
+D50031,Analytics Add-on Deal 31,C1131,P10279,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Outbound,2023-12-09,2024-03-25
+D50032,Premium Support Deal 32,C1070,P10097,New,2000.0,0.05,100.0,Premium Support,Outbound,2024-02-11,2024-05-27
+D50033,Analytics Add-on Deal 33,C1008,P10216,Negotiation,2000.0,0.7,1400.0,Analytics Add-on,Outbound,2024-07-22,2024-10-30
+D50034,Analytics Add-on Deal 34,C1001,P10314,Qualified,2000.0,0.3,600.0,Analytics Add-on,Outbound,2024-06-15,2024-09-28
+D50035,Core Platform Deal 35,C1168,P10017,Qualified,2000.0,0.3,600.0,Core Platform,Event,2023-07-28,2023-10-02
+D50036,Core Platform Deal 36,C1198,P10310,Closed Lost,2000.0,0.0,0.0,Core Platform,Inbound,2023-10-21,2024-03-15
+D50037,Premium Support Deal 37,C1199,P10454,Negotiation,2000.0,0.7,1400.0,Premium Support,Outbound,2023-09-04,2023-10-05
+D50038,Implementation Deal 38,C1165,P10547,New,2000.0,0.05,100.0,Implementation,Inbound,2023-12-19,2024-03-01
+D50039,Analytics Add-on Deal 39,C1009,P10562,Negotiation,2000.0,0.7,1400.0,Analytics Add-on,Partner,2024-03-12,2024-06-16
+D50040,Premium Support Deal 40,C1118,P10281,New,2000.0,0.05,100.0,Premium Support,Inbound,2023-02-09,2023-05-17
+D50041,Analytics Add-on Deal 41,C1078,P10298,New,2000.0,0.05,100.0,Analytics Add-on,Outbound,2023-07-31,2023-11-13
+D50042,Implementation Deal 42,C1170,P10368,Qualified,2000.0,0.3,600.0,Implementation,Inbound,2024-05-29,2024-09-18
+D50043,Analytics Add-on Deal 43,C1087,P10549,Closed Lost,2000.0,0.0,0.0,Analytics Add-on,Outbound,2023-07-09,2023-09-23
+D50044,AI Module Deal 44,C1050,P10386,New,2000.0,0.05,100.0,AI Module,Partner,2023-05-18,2023-06-17
+D50045,Premium Support Deal 45,C1071,P10520,Proposal,2000.0,0.5,1000.0,Premium Support,Referral,2023-07-06,2023-08-21
+D50046,Core Platform Deal 46,C1184,P10156,New,2000.0,0.05,100.0,Core Platform,Referral,2024-04-20,2024-06-04
+D50047,Analytics Add-on Deal 47,C1136,P10193,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Outbound,2023-04-12,2023-05-20
+D50048,Premium Support Deal 48,C1138,P10525,Qualified,2000.0,0.3,600.0,Premium Support,Event,2024-11-17,2025-02-07
+D50049,Premium Support Deal 49,C1199,P10454,Proposal,2000.0,0.5,1000.0,Premium Support,Outbound,2024-02-13,2024-05-25
+D50050,Analytics Add-on Deal 50,C1092,P10127,Discovery,2000.0,0.15,300.0,Analytics Add-on,Event,2024-03-10,2024-06-06
+D50051,Core Platform Deal 51,C1026,P10321,Negotiation,2000.0,0.7,1400.0,Core Platform,Outbound,2023-07-27,2023-09-03
+D50052,Core Platform Deal 52,C1073,P10075,Closed Lost,2000.0,0.0,0.0,Core Platform,Outbound,2023-11-26,2024-04-28
+D50053,Analytics Add-on Deal 53,C1004,P10019,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Inbound,2024-05-11,2024-07-20
+D50054,Premium Support Deal 54,C1014,P10514,Qualified,2000.0,0.3,600.0,Premium Support,Outbound,2024-04-01,2024-05-15
+D50055,Core Platform Deal 55,C1128,P10083,Closed Won,2000.0,1.0,2000.0,Core Platform,Inbound,2023-08-20,2023-11-08
+D50056,Analytics Add-on Deal 56,C1149,P10045,New,2000.0,0.05,100.0,Analytics Add-on,Partner,2025-03-08,2025-06-20
+D50057,Analytics Add-on Deal 57,C1000,P10289,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Outbound,2024-01-07,2024-02-16
+D50058,Analytics Add-on Deal 58,C1149,P10422,Closed Won,2000.0,1.0,2000.0,Analytics Add-on,Marketplace,2024-04-16,2024-05-08
+D50059,Premium Support Deal 59,C1171,P10567,New,2000.0,0.05,100.0,Premium Support,Inbound,2024-03-03,2024-05-26
+D50060,Core Platform Deal 60,C1002,P10356,Qualified,2000.0,0.3,600.0,Core Platform,Inbound,2023-05-30,2023-07-04
+D50061,Premium Support Deal 61,C1188,P10398,Discovery,2000.0,0.15,300.0,Premium Support,Partner,2023-10-14,2024-01-04
+D50062,AI Module Deal 62,C1048,P10162,Proposal,2000.0,0.5,1000.0,AI Module,Outbound,2023-06-09,2023-07-28
+D50063,Core Platform Deal 63,C1097,P10081,Proposal,2000.0,0.5,1000.0,Core Platform,Outbound,2024-04-16,2024-06-23
+D50064,Premium Support Deal 64,C1012,P10272,Discovery,2000.0,0.15,300.0,Premium Support,Partner,2023-08-12,2023-11-21
+D50065,Core Platform Deal 65,C1125,P10064,Qualified,2000.0,0.3,600.0,Core Platform,Outbound,2024-02-09,2024-04-12
+D50066,AI Module Deal 66,C1056,P10147,Discovery,2000.0,0.15,300.0,AI Module,Inbound,2023-07-24,2023-10-18
+D50067,Implementation Deal 67,C1155,P10268,Qualified,2000.0,0.3,600.0,Implementation,Event,2024-02-19,2024-04-07
+D50068,Analytics Add-on Deal 68,C1067,P10363,New,2000.0,0.05,100.0,Analytics Add-on,Inbound,2023-03-28,2023-07-06
+D50069,Premium Support Deal 69,C1190,P10383,Closed Won,2000.0,1.0,2000.0,Premium Support,Event,2024-09-20,2025-03-12
+D50070,AI Module Deal 70,C1161,P10055,New,2000.0,0.05,100.0,AI Module,Inbound,2023-08-02,2023-11-21
+D50071,AI Module Deal 71,C1172,P10163,Closed Won,2000.0,1.0,2000.0,AI Module,Outbound,2024-12-03,2025-01-26
+D50072,Core Platform Deal 72,C1092,P10529,Proposal,2000.0,0.5,1000.0,Core Platform,Inbound,2023-07-15,2023-08-27
+D50073,Core Platform Deal 73,C1194,P10262,Discovery,2000.0,0.15,300.0,Core Platform,Referral,2023-07-11,2023-10-29
+D50074,Analytics Add-on Deal 74,C1063,P10225,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Inbound,2023-06-01,2023-08-06
+D50075,Core Platform Deal 75,C1105,P10589,Qualified,2000.0,0.3,600.0,Core Platform,Partner,2023-12-23,2024-03-05
+D50076,Premium Support Deal 76,C1181,P10451,Qualified,2000.0,0.3,600.0,Premium Support,Outbound,2024-12-14,2025-01-21
+D50077,Premium Support Deal 77,C1144,P10221,New,2000.0,0.05,100.0,Premium Support,Inbound,2023-08-13,2023-11-08
+D50078,Premium Support Deal 78,C1007,P10460,Qualified,2000.0,0.3,600.0,Premium Support,Referral,2024-03-28,2024-05-16
+D50079,Implementation Deal 79,C1099,P10274,Discovery,2000.0,0.15,300.0,Implementation,Outbound,2024-04-22,2024-07-10
+D50080,Premium Support Deal 80,C1122,P10171,New,2000.0,0.05,100.0,Premium Support,Inbound,2023-05-03,2023-06-21
+D50081,Core Platform Deal 81,C1065,P10165,Qualified,2000.0,0.3,600.0,Core Platform,Inbound,2023-09-19,2023-11-23
+D50082,Core Platform Deal 82,C1020,P10405,New,2000.0,0.05,100.0,Core Platform,Outbound,2024-01-17,2024-03-13
+D50083,Premium Support Deal 83,C1119,P10551,Discovery,2000.0,0.15,300.0,Premium Support,Inbound,2023-09-08,2023-12-18
+D50084,AI Module Deal 84,C1087,P10478,New,2000.0,0.05,100.0,AI Module,Inbound,2024-09-07,2024-11-07
+D50085,AI Module Deal 85,C1019,P10169,New,2000.0,0.05,100.0,AI Module,Inbound,2023-07-02,2023-08-01
+D50086,AI Module Deal 86,C1007,P10315,Discovery,2000.0,0.15,300.0,AI Module,Outbound,2024-10-16,2024-12-01
+D50087,Analytics Add-on Deal 87,C1059,P10532,Closed Lost,2000.0,0.0,0.0,Analytics Add-on,Outbound,2024-02-16,2024-07-16
+D50088,Implementation Deal 88,C1047,P10151,New,2000.0,0.05,100.0,Implementation,Inbound,2023-07-14,2023-11-04
+D50089,Premium Support Deal 89,C1031,P10595,Proposal,2000.0,0.5,1000.0,Premium Support,Marketplace,2023-09-21,2023-12-04
+D50090,Analytics Add-on Deal 90,C1095,P10296,New,2000.0,0.05,100.0,Analytics Add-on,Event,2023-11-21,2024-02-24
+D50091,AI Module Deal 91,C1008,P10579,Closed Won,2000.0,1.0,2000.0,AI Module,Inbound,2023-08-18,2023-10-03
+D50092,Premium Support Deal 92,C1014,P10141,New,2000.0,0.05,100.0,Premium Support,Inbound,2024-12-01,2025-02-13
+D50093,Analytics Add-on Deal 93,C1096,P10008,Closed Lost,2000.0,0.0,0.0,Analytics Add-on,Event,2023-10-24,2023-11-16
+D50094,Core Platform Deal 94,C1160,P10286,Proposal,2000.0,0.5,1000.0,Core Platform,Outbound,2024-12-26,2025-02-23
+D50095,AI Module Deal 95,C1143,P10222,New,2000.0,0.05,100.0,AI Module,Outbound,2024-06-23,2024-10-14
+D50096,Analytics Add-on Deal 96,C1029,P10146,Closed Won,2000.0,1.0,2000.0,Analytics Add-on,Outbound,2023-03-26,2023-06-08
+D50097,Core Platform Deal 97,C1082,P10414,Qualified,2000.0,0.3,600.0,Core Platform,Referral,2023-04-15,2023-05-15
+D50098,AI Module Deal 98,C1036,P10517,Discovery,2000.0,0.15,300.0,AI Module,Inbound,2023-07-30,2023-09-02
+D50099,Implementation Deal 99,C1086,P10408,Negotiation,2000.0,0.7,1400.0,Implementation,Referral,2024-01-28,2024-04-29
+D50100,AI Module Deal 100,C1113,P10349,Closed Won,2000.0,1.0,2000.0,AI Module,Referral,2023-05-07,2023-11-01
+D50101,Implementation Deal 101,C1123,P10118,Qualified,2000.0,0.3,600.0,Implementation,Outbound,2023-07-24,2023-10-26
+D50102,Implementation Deal 102,C1037,P10261,Discovery,2000.0,0.15,300.0,Implementation,Partner,2023-11-16,2024-03-02
+D50103,Implementation Deal 103,C1088,P10582,Negotiation,2000.0,0.7,1400.0,Implementation,Inbound,2025-04-28,2025-08-08
+D50104,Premium Support Deal 104,C1072,P10123,Proposal,2000.0,0.5,1000.0,Premium Support,Outbound,2024-05-01,2024-06-23
+D50105,Premium Support Deal 105,C1157,P10024,Closed Won,2000.0,1.0,2000.0,Premium Support,Outbound,2025-04-03,2025-08-27
+D50106,Implementation Deal 106,C1175,P10086,Proposal,2000.0,0.5,1000.0,Implementation,Outbound,2024-01-06,2024-04-22
+D50107,Core Platform Deal 107,C1095,P10187,Discovery,2000.0,0.15,300.0,Core Platform,Inbound,2023-12-11,2024-04-07
+D50108,Implementation Deal 108,C1082,P10173,Closed Lost,2000.0,0.0,0.0,Implementation,Outbound,2023-10-24,2023-12-02
+D50109,Analytics Add-on Deal 109,C1105,P10589,New,2000.0,0.05,100.0,Analytics Add-on,Inbound,2023-12-06,2024-03-18
+D50110,Implementation Deal 110,C1162,P10332,Discovery,2000.0,0.15,300.0,Implementation,Inbound,2023-05-27,2023-07-02
+D50111,Premium Support Deal 111,C1183,P10578,Qualified,2000.0,0.3,600.0,Premium Support,Inbound,2024-03-19,2024-04-30
+D50112,Premium Support Deal 112,C1172,P10140,Proposal,2000.0,0.5,1000.0,Premium Support,Referral,2023-09-13,2023-12-19
+D50113,Analytics Add-on Deal 113,C1165,P10439,New,2000.0,0.05,100.0,Analytics Add-on,Inbound,2023-09-24,2023-12-05
+D50114,Analytics Add-on Deal 114,C1013,P10395,Negotiation,2000.0,0.7,1400.0,Analytics Add-on,Outbound,2023-07-25,2023-10-19
+D50115,AI Module Deal 115,C1122,P10171,Qualified,2000.0,0.3,600.0,AI Module,Inbound,2023-05-23,2023-07-27
+D50116,Core Platform Deal 116,C1074,P10404,Qualified,2000.0,0.3,600.0,Core Platform,Inbound,2023-08-03,2023-09-15
+D50117,Core Platform Deal 117,C1093,P10530,Negotiation,2000.0,0.7,1400.0,Core Platform,Outbound,2023-05-31,2023-09-19
+D50118,Core Platform Deal 118,C1092,P10085,Qualified,2000.0,0.3,600.0,Core Platform,Inbound,2024-02-12,2024-05-23
+D50119,Premium Support Deal 119,C1029,P10146,New,2000.0,0.05,100.0,Premium Support,Outbound,2023-07-11,2023-09-05
+D50120,Core Platform Deal 120,C1186,P10339,New,2000.0,0.05,100.0,Core Platform,Outbound,2024-09-23,2024-11-28
+D50121,AI Module Deal 121,C1050,P10386,Closed Lost,2000.0,0.0,0.0,AI Module,Marketplace,2023-07-18,2023-10-11
+D50122,AI Module Deal 122,C1177,P10080,New,2000.0,0.05,100.0,AI Module,Marketplace,2025-04-05,2025-07-19
+D50123,Core Platform Deal 123,C1073,P10277,Discovery,2000.0,0.15,300.0,Core Platform,Outbound,2024-04-13,2024-06-06
+D50124,Analytics Add-on Deal 124,C1138,P10397,Qualified,2000.0,0.3,600.0,Analytics Add-on,Referral,2023-10-06,2024-01-10
+D50125,AI Module Deal 125,C1043,P10211,Qualified,2000.0,0.3,600.0,AI Module,Inbound,2023-06-21,2023-10-18
+D50126,Analytics Add-on Deal 126,C1140,P10082,New,2000.0,0.05,100.0,Analytics Add-on,Outbound,2023-11-07,2023-12-10
+D50127,Premium Support Deal 127,C1043,P10211,Qualified,2000.0,0.3,600.0,Premium Support,Referral,2024-04-12,2024-07-29
+D50128,AI Module Deal 128,C1170,P10372,Qualified,2000.0,0.3,600.0,AI Module,Inbound,2024-01-15,2024-04-27
+D50129,Analytics Add-on Deal 129,C1108,P10330,Closed Lost,2000.0,0.0,0.0,Analytics Add-on,Inbound,2024-03-03,2024-07-21
+D50130,Core Platform Deal 130,C1027,P10287,New,2000.0,0.05,100.0,Core Platform,Inbound,2024-01-20,2024-03-05
+D50131,Premium Support Deal 131,C1059,P10182,Discovery,2000.0,0.15,300.0,Premium Support,Outbound,2023-12-20,2024-02-06
+D50132,Implementation Deal 132,C1047,P10198,Qualified,2000.0,0.3,600.0,Implementation,Outbound,2023-07-11,2023-09-07
+D50133,Implementation Deal 133,C1067,P10363,Qualified,2000.0,0.3,600.0,Implementation,Outbound,2023-05-16,2023-08-04
+D50134,Core Platform Deal 134,C1025,P10100,Proposal,2000.0,0.5,1000.0,Core Platform,Outbound,2024-01-14,2024-03-01
+D50135,Premium Support Deal 135,C1074,P10404,Discovery,2000.0,0.15,300.0,Premium Support,Outbound,2023-03-11,2023-06-06
+D50136,Premium Support Deal 136,C1122,P10171,Discovery,2000.0,0.15,300.0,Premium Support,Referral,2023-04-08,2023-06-20
+D50137,Premium Support Deal 137,C1161,P10055,Proposal,2000.0,0.5,1000.0,Premium Support,Inbound,2023-09-10,2023-10-25
+D50138,Premium Support Deal 138,C1134,P10275,Qualified,2000.0,0.3,600.0,Premium Support,Referral,2024-09-04,2024-12-07
+D50139,Implementation Deal 139,C1089,P10254,Qualified,2000.0,0.3,600.0,Implementation,Outbound,2023-05-11,2023-06-11
+D50140,Analytics Add-on Deal 140,C1075,P10022,New,2000.0,0.05,100.0,Analytics Add-on,Referral,2023-06-03,2023-08-27
+D50141,Premium Support Deal 141,C1176,P10003,Discovery,2000.0,0.15,300.0,Premium Support,Referral,2024-11-10,2025-02-26
+D50142,Analytics Add-on Deal 142,C1188,P10325,New,2000.0,0.05,100.0,Analytics Add-on,Outbound,2024-10-07,2024-12-03
+D50143,Premium Support Deal 143,C1159,P10116,New,2000.0,0.05,100.0,Premium Support,Inbound,2023-08-23,2023-11-25
+D50144,AI Module Deal 144,C1190,P10383,Qualified,2000.0,0.3,600.0,AI Module,Outbound,2023-07-28,2023-08-31
+D50145,AI Module Deal 145,C1130,P10113,Closed Won,2000.0,1.0,2000.0,AI Module,Marketplace,2023-07-12,2023-11-09
+D50146,AI Module Deal 146,C1068,P10099,Discovery,2000.0,0.15,300.0,AI Module,Outbound,2023-10-05,2023-11-25
+D50147,Premium Support Deal 147,C1005,P10012,Discovery,2000.0,0.15,300.0,Premium Support,Inbound,2023-10-10,2023-11-21
+D50148,Analytics Add-on Deal 148,C1130,P10113,New,2000.0,0.05,100.0,Analytics Add-on,Inbound,2023-09-16,2023-12-19
+D50149,Implementation Deal 149,C1059,P10569,Qualified,2000.0,0.3,600.0,Implementation,Marketplace,2024-06-13,2024-07-28
+D50150,Core Platform Deal 150,C1071,P10067,New,2000.0,0.05,100.0,Core Platform,Inbound,2023-04-02,2023-07-26
+D50151,Implementation Deal 151,C1054,P10401,Closed Won,2000.0,1.0,2000.0,Implementation,Inbound,2023-11-12,2024-01-29
+D50152,Premium Support Deal 152,C1067,P10363,Proposal,2000.0,0.5,1000.0,Premium Support,Outbound,2024-10-28,2024-12-28
+D50153,AI Module Deal 153,C1059,P10569,Closed Lost,2000.0,0.0,0.0,AI Module,Marketplace,2023-06-09,2023-09-11
+D50154,AI Module Deal 154,C1084,P10039,Closed Won,2000.0,1.0,2000.0,AI Module,Outbound,2024-02-21,2024-04-26
+D50155,Analytics Add-on Deal 155,C1089,P10254,Qualified,2000.0,0.3,600.0,Analytics Add-on,Outbound,2023-05-20,2023-09-05
+D50156,Premium Support Deal 156,C1001,P10314,Qualified,2000.0,0.3,600.0,Premium Support,Outbound,2024-02-10,2024-05-07
+D50157,Implementation Deal 157,C1156,P10091,Discovery,2000.0,0.15,300.0,Implementation,Inbound,2024-05-30,2024-08-13
+D50158,Premium Support Deal 158,C1037,P10261,Qualified,2000.0,0.3,600.0,Premium Support,Event,2024-03-29,2024-06-18
+D50159,Premium Support Deal 159,C1154,P10476,Closed Won,2000.0,1.0,2000.0,Premium Support,Outbound,2024-01-15,2024-05-14
+D50160,AI Module Deal 160,C1106,P10186,New,2000.0,0.05,100.0,AI Module,Outbound,2024-04-14,2024-07-15
+D50161,Implementation Deal 161,C1024,P10120,Closed Won,2000.0,1.0,2000.0,Implementation,Partner,2024-11-22,2025-02-20
+D50162,Core Platform Deal 162,C1116,P10487,Discovery,2000.0,0.15,300.0,Core Platform,Marketplace,2023-09-19,2023-12-17
+D50163,AI Module Deal 163,C1066,P10172,Closed Won,2000.0,1.0,2000.0,AI Module,Outbound,2024-01-27,2024-04-15
+D50164,Implementation Deal 164,C1134,P10275,Closed Lost,2000.0,0.0,0.0,Implementation,Inbound,2024-01-28,2024-06-07
+D50165,Analytics Add-on Deal 165,C1122,P10171,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Partner,2025-05-13,2025-08-31
+D50166,AI Module Deal 166,C1121,P10051,Proposal,2000.0,0.5,1000.0,AI Module,Outbound,2023-01-23,2023-04-17
+D50167,Analytics Add-on Deal 167,C1108,P10013,Qualified,2000.0,0.3,600.0,Analytics Add-on,Event,2024-02-27,2024-05-23
+D50168,AI Module Deal 168,C1002,P10174,Negotiation,2000.0,0.7,1400.0,AI Module,Event,2024-03-04,2024-06-12
+D50169,Premium Support Deal 169,C1047,P10198,Closed Lost,2000.0,0.0,0.0,Premium Support,Inbound,2024-09-27,2025-01-05
+D50170,Implementation Deal 170,C1056,P10025,Negotiation,2000.0,0.7,1400.0,Implementation,Marketplace,2023-10-14,2023-12-08
+D50171,Analytics Add-on Deal 171,C1076,P10166,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Outbound,2024-04-10,2024-05-21
+D50172,AI Module Deal 172,C1046,P10059,Proposal,2000.0,0.5,1000.0,AI Module,Outbound,2023-08-15,2023-11-23
+D50173,Analytics Add-on Deal 173,C1160,P10286,Negotiation,2000.0,0.7,1400.0,Analytics Add-on,Inbound,2023-06-04,2023-08-18
+D50174,AI Module Deal 174,C1079,P10007,Qualified,2000.0,0.3,600.0,AI Module,Event,2024-04-08,2024-06-23
+D50175,AI Module Deal 175,C1024,P10362,Negotiation,2000.0,0.7,1400.0,AI Module,Outbound,2023-06-01,2023-09-17
+D50176,Core Platform Deal 176,C1035,P10001,Qualified,2000.0,0.3,600.0,Core Platform,Outbound,2023-09-26,2023-12-02
+D50177,Core Platform Deal 177,C1024,P10112,New,2000.0,0.05,100.0,Core Platform,Event,2023-05-12,2023-07-01
+D50178,Core Platform Deal 178,C1028,P10027,Qualified,2000.0,0.3,600.0,Core Platform,Outbound,2023-04-12,2023-05-25
+D50179,Analytics Add-on Deal 179,C1015,P10236,Qualified,2000.0,0.3,600.0,Analytics Add-on,Outbound,2023-07-16,2023-08-16
+D50180,Premium Support Deal 180,C1060,P10371,New,2000.0,0.05,100.0,Premium Support,Partner,2024-10-18,2025-01-27
+D50181,AI Module Deal 181,C1190,P10383,New,2000.0,0.05,100.0,AI Module,Referral,2025-05-01,2025-08-08
+D50182,Implementation Deal 182,C1149,P10016,Qualified,2000.0,0.3,600.0,Implementation,Event,2024-04-02,2024-06-03
+D50183,Core Platform Deal 183,C1014,P10590,New,2000.0,0.05,100.0,Core Platform,Event,2024-02-06,2024-03-12
+D50184,Analytics Add-on Deal 184,C1010,P10234,Discovery,2000.0,0.15,300.0,Analytics Add-on,Outbound,2025-01-18,2025-05-17
+D50185,Analytics Add-on Deal 185,C1081,P10545,Negotiation,2000.0,0.7,1400.0,Analytics Add-on,Outbound,2023-11-04,2024-01-09
+D50186,Analytics Add-on Deal 186,C1119,P10551,Closed Lost,2000.0,0.0,0.0,Analytics Add-on,Inbound,2023-11-02,2024-04-06
+D50187,Implementation Deal 187,C1069,P10282,Proposal,2000.0,0.5,1000.0,Implementation,Outbound,2023-09-04,2023-11-09
+D50188,Implementation Deal 188,C1044,P10472,Closed Lost,2000.0,0.0,0.0,Implementation,Outbound,2024-07-17,2024-08-08
+D50189,Core Platform Deal 189,C1070,P10214,Proposal,2000.0,0.5,1000.0,Core Platform,Referral,2024-07-06,2024-10-20
+D50190,Implementation Deal 190,C1146,P10500,Discovery,2000.0,0.15,300.0,Implementation,Inbound,2024-10-18,2024-11-29
+D50191,Core Platform Deal 191,C1143,P10468,Proposal,2000.0,0.5,1000.0,Core Platform,Inbound,2023-07-20,2023-09-27
+D50192,Implementation Deal 192,C1076,P10166,Proposal,2000.0,0.5,1000.0,Implementation,Inbound,2023-11-01,2024-01-27
+D50193,Implementation Deal 193,C1106,P10186,Qualified,2000.0,0.3,600.0,Implementation,Inbound,2024-05-21,2024-07-07
+D50194,Implementation Deal 194,C1042,P10434,New,2000.0,0.05,100.0,Implementation,Outbound,2025-10-08,2026-01-02
+D50195,Core Platform Deal 195,C1185,P10220,Proposal,2000.0,0.5,1000.0,Core Platform,Inbound,2023-11-17,2024-03-08
+D50196,AI Module Deal 196,C1060,P10010,New,2000.0,0.05,100.0,AI Module,Inbound,2023-03-23,2023-05-29
+D50197,Core Platform Deal 197,C1039,P10177,Proposal,2000.0,0.5,1000.0,Core Platform,Inbound,2024-06-03,2024-08-03
+D50198,AI Module Deal 198,C1002,P10356,New,2000.0,0.05,100.0,AI Module,Referral,2023-03-28,2023-07-21
+D50199,Analytics Add-on Deal 199,C1006,P10471,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Partner,2025-05-01,2025-08-04
+D50200,Analytics Add-on Deal 200,C1050,P10386,Qualified,2000.0,0.3,600.0,Analytics Add-on,Inbound,2024-04-20,2024-08-04
+D50201,Core Platform Deal 201,C1026,P10321,New,2000.0,0.05,100.0,Core Platform,Referral,2024-03-27,2024-07-21
+D50202,AI Module Deal 202,C1167,P10586,Qualified,2000.0,0.3,600.0,AI Module,Outbound,2023-11-09,2024-01-02
+D50203,AI Module Deal 203,C1103,P10524,Proposal,2000.0,0.5,1000.0,AI Module,Inbound,2023-07-18,2023-10-13
+D50204,AI Module Deal 204,C1183,P10442,Negotiation,2000.0,0.7,1400.0,AI Module,Outbound,2024-03-15,2024-06-27
+D50205,Analytics Add-on Deal 205,C1081,P10599,Closed Won,2000.0,1.0,2000.0,Analytics Add-on,Inbound,2023-05-03,2023-06-19
+D50206,Core Platform Deal 206,C1001,P10250,Qualified,2000.0,0.3,600.0,Core Platform,Referral,2023-06-30,2023-10-25
+D50207,Premium Support Deal 207,C1132,P10000,Proposal,2000.0,0.5,1000.0,Premium Support,Inbound,2024-06-04,2024-09-07
+D50208,AI Module Deal 208,C1166,P10592,Discovery,2000.0,0.15,300.0,AI Module,Marketplace,2023-08-28,2023-10-26
+D50209,AI Module Deal 209,C1137,P10360,Discovery,2000.0,0.15,300.0,AI Module,Inbound,2024-01-11,2024-04-30
+D50210,Premium Support Deal 210,C1019,P10169,Discovery,2000.0,0.15,300.0,Premium Support,Outbound,2024-01-08,2024-03-11
+D50211,Core Platform Deal 211,C1122,P10171,Proposal,2000.0,0.5,1000.0,Core Platform,Event,2023-11-17,2024-03-11
+D50212,AI Module Deal 212,C1170,P10111,Discovery,2000.0,0.15,300.0,AI Module,Inbound,2023-10-30,2024-02-05
+D50213,Core Platform Deal 213,C1032,P10046,New,2000.0,0.05,100.0,Core Platform,Outbound,2024-05-01,2024-07-17
+D50214,AI Module Deal 214,C1028,P10461,Proposal,2000.0,0.5,1000.0,AI Module,Outbound,2024-05-09,2024-07-17
+D50215,Implementation Deal 215,C1079,P10129,Proposal,2000.0,0.5,1000.0,Implementation,Outbound,2023-06-21,2023-09-09
+D50216,AI Module Deal 216,C1000,P10289,Discovery,2000.0,0.15,300.0,AI Module,Inbound,2023-08-20,2023-12-07
+D50217,Implementation Deal 217,C1198,P10310,New,2000.0,0.05,100.0,Implementation,Inbound,2025-09-22,2025-11-03
+D50218,Core Platform Deal 218,C1057,P10104,Qualified,2000.0,0.3,600.0,Core Platform,Outbound,2023-08-26,2023-12-23
+D50219,AI Module Deal 219,C1035,P10227,Qualified,2000.0,0.3,600.0,AI Module,Outbound,2023-07-20,2023-09-18
+D50220,Analytics Add-on Deal 220,C1116,P10487,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Outbound,2024-06-05,2024-08-12
+D50221,Analytics Add-on Deal 221,C1030,P10326,Discovery,2000.0,0.15,300.0,Analytics Add-on,Inbound,2023-11-12,2024-02-12
+D50222,Premium Support Deal 222,C1055,P10125,Proposal,2000.0,0.5,1000.0,Premium Support,Outbound,2023-03-27,2023-06-12
+D50223,Analytics Add-on Deal 223,C1036,P10482,Closed Won,2000.0,1.0,2000.0,Analytics Add-on,Outbound,2024-09-16,2024-12-26
+D50224,Implementation Deal 224,C1191,P10561,Discovery,2000.0,0.15,300.0,Implementation,Outbound,2023-06-25,2023-09-10
+D50225,Analytics Add-on Deal 225,C1082,P10136,Closed Lost,2000.0,0.0,0.0,Analytics Add-on,Outbound,2023-04-02,2023-06-16
+D50226,Analytics Add-on Deal 226,C1059,P10182,Qualified,2000.0,0.3,600.0,Analytics Add-on,Inbound,2024-01-18,2024-02-28
+D50227,Analytics Add-on Deal 227,C1085,P10543,Discovery,2000.0,0.15,300.0,Analytics Add-on,Inbound,2023-07-06,2023-10-21
+D50228,AI Module Deal 228,C1066,P10172,Qualified,2000.0,0.3,600.0,AI Module,Inbound,2023-06-18,2023-09-11
+D50229,Premium Support Deal 229,C1070,P10097,New,2000.0,0.05,100.0,Premium Support,Outbound,2024-02-04,2024-03-22
+D50230,Core Platform Deal 230,C1133,P10041,New,2000.0,0.05,100.0,Core Platform,Inbound,2023-12-29,2024-02-23
+D50231,Premium Support Deal 231,C1052,P10107,Qualified,2000.0,0.3,600.0,Premium Support,Outbound,2024-02-21,2024-04-18
+D50232,Implementation Deal 232,C1021,P10552,Negotiation,2000.0,0.7,1400.0,Implementation,Outbound,2023-09-06,2023-12-26
+D50233,AI Module Deal 233,C1111,P10568,Closed Won,2000.0,1.0,2000.0,AI Module,Outbound,2024-08-08,2024-11-10
+D50234,AI Module Deal 234,C1113,P10349,Proposal,2000.0,0.5,1000.0,AI Module,Outbound,2024-05-14,2024-08-03
+D50235,Analytics Add-on Deal 235,C1121,P10051,New,2000.0,0.05,100.0,Analytics Add-on,Inbound,2024-06-17,2024-08-01
+D50236,Analytics Add-on Deal 236,C1103,P10311,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Outbound,2023-04-12,2023-07-27
+D50237,Implementation Deal 237,C1189,P10072,Proposal,2000.0,0.5,1000.0,Implementation,Event,2024-06-26,2024-09-21
+D50238,AI Module Deal 238,C1102,P10106,Negotiation,2000.0,0.7,1400.0,AI Module,Outbound,2024-09-02,2024-10-10
+D50239,Core Platform Deal 239,C1170,P10368,Negotiation,2000.0,0.7,1400.0,Core Platform,Referral,2023-09-15,2023-11-09
+D50240,Premium Support Deal 240,C1069,P10282,Closed Won,2000.0,1.0,2000.0,Premium Support,Partner,2023-05-31,2023-07-12
+D50241,AI Module Deal 241,C1036,P10482,Qualified,2000.0,0.3,600.0,AI Module,Outbound,2023-03-26,2023-07-10
+D50242,Core Platform Deal 242,C1188,P10325,Proposal,2000.0,0.5,1000.0,Core Platform,Inbound,2023-07-11,2023-09-14
+D50243,Core Platform Deal 243,C1189,P10559,Discovery,2000.0,0.15,300.0,Core Platform,Outbound,2023-12-04,2024-01-11
+D50244,Premium Support Deal 244,C1185,P10354,Closed Lost,2000.0,0.0,0.0,Premium Support,Inbound,2023-11-30,2024-02-03
+D50245,Core Platform Deal 245,C1175,P10475,New,2000.0,0.05,100.0,Core Platform,Outbound,2023-06-15,2023-09-28
+D50246,Implementation Deal 246,C1151,P10565,New,2000.0,0.05,100.0,Implementation,Referral,2023-05-14,2023-08-08
+D50247,Core Platform Deal 247,C1021,P10276,New,2000.0,0.05,100.0,Core Platform,Referral,2025-08-03,2025-10-03
+D50248,Implementation Deal 248,C1067,P10363,Negotiation,2000.0,0.7,1400.0,Implementation,Outbound,2024-07-30,2024-11-03
+D50249,Core Platform Deal 249,C1020,P10405,Qualified,2000.0,0.3,600.0,Core Platform,Outbound,2024-07-17,2024-10-11
+D50250,Analytics Add-on Deal 250,C1102,P10106,Qualified,2000.0,0.3,600.0,Analytics Add-on,Outbound,2024-04-16,2024-07-08
+D50251,Core Platform Deal 251,C1133,P10041,Closed Lost,2000.0,0.0,0.0,Core Platform,Partner,2023-10-24,2024-03-02
+D50252,Implementation Deal 252,C1045,P10557,Closed Won,2000.0,1.0,2000.0,Implementation,Referral,2024-07-13,2024-12-18
+D50253,Core Platform Deal 253,C1106,P10068,Discovery,2000.0,0.15,300.0,Core Platform,Marketplace,2023-09-27,2023-12-27
+D50254,Core Platform Deal 254,C1048,P10162,Discovery,2000.0,0.15,300.0,Core Platform,Inbound,2023-05-29,2023-09-19
+D50255,Core Platform Deal 255,C1039,P10177,Negotiation,2000.0,0.7,1400.0,Core Platform,Outbound,2023-06-08,2023-09-01
+D50256,Implementation Deal 256,C1029,P10146,Closed Won,2000.0,1.0,2000.0,Implementation,Inbound,2023-08-30,2023-10-06
+D50257,Core Platform Deal 257,C1055,P10531,Qualified,2000.0,0.3,600.0,Core Platform,Inbound,2023-07-14,2023-08-29
+D50258,Premium Support Deal 258,C1092,P10127,Proposal,2000.0,0.5,1000.0,Premium Support,Event,2024-01-20,2024-05-08
+D50259,Premium Support Deal 259,C1087,P10094,Discovery,2000.0,0.15,300.0,Premium Support,Marketplace,2023-02-14,2023-04-22
+D50260,Implementation Deal 260,C1016,P10495,Negotiation,2000.0,0.7,1400.0,Implementation,Inbound,2024-04-10,2024-07-20
+D50261,Analytics Add-on Deal 261,C1082,P10136,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Inbound,2023-10-06,2024-01-26
+D50262,Premium Support Deal 262,C1198,P10134,Qualified,2000.0,0.3,600.0,Premium Support,Inbound,2023-07-06,2023-09-03
+D50263,AI Module Deal 263,C1165,P10263,New,2000.0,0.05,100.0,AI Module,Partner,2023-09-21,2023-12-17
+D50264,Premium Support Deal 264,C1074,P10184,Closed Won,2000.0,1.0,2000.0,Premium Support,Inbound,2023-09-17,2023-12-18
+D50265,AI Module Deal 265,C1050,P10386,Proposal,2000.0,0.5,1000.0,AI Module,Inbound,2024-06-02,2024-07-23
+D50266,Implementation Deal 266,C1103,P10311,Discovery,2000.0,0.15,300.0,Implementation,Inbound,2024-09-20,2024-11-05
+D50267,Analytics Add-on Deal 267,C1001,P10250,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Outbound,2024-01-13,2024-02-26
+D50268,AI Module Deal 268,C1183,P10578,Proposal,2000.0,0.5,1000.0,AI Module,Event,2024-07-27,2024-10-12
+D50269,AI Module Deal 269,C1147,P10428,Qualified,2000.0,0.3,600.0,AI Module,Inbound,2024-02-18,2024-04-19
+D50270,Premium Support Deal 270,C1060,P10328,Proposal,2000.0,0.5,1000.0,Premium Support,Outbound,2024-02-06,2024-05-22
+D50271,AI Module Deal 271,C1099,P10274,Proposal,2000.0,0.5,1000.0,AI Module,Inbound,2023-10-25,2024-02-16
+D50272,Implementation Deal 272,C1101,P10510,Closed Lost,2000.0,0.0,0.0,Implementation,Outbound,2024-02-03,2024-06-09
+D50273,Implementation Deal 273,C1194,P10262,New,2000.0,0.05,100.0,Implementation,Outbound,2023-11-20,2024-01-28
+D50274,Implementation Deal 274,C1106,P10186,New,2000.0,0.05,100.0,Implementation,Inbound,2023-12-18,2024-03-13
+D50275,Premium Support Deal 275,C1194,P10102,New,2000.0,0.05,100.0,Premium Support,Inbound,2024-05-23,2024-08-18
+D50276,Analytics Add-on Deal 276,C1186,P10308,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Partner,2023-05-17,2023-07-01
+D50277,Premium Support Deal 277,C1001,P10314,Proposal,2000.0,0.5,1000.0,Premium Support,Inbound,2024-07-21,2024-09-16
+D50278,Implementation Deal 278,C1042,P10324,Closed Won,2000.0,1.0,2000.0,Implementation,Outbound,2024-04-09,2024-07-30
+D50279,Premium Support Deal 279,C1128,P10266,Proposal,2000.0,0.5,1000.0,Premium Support,Outbound,2023-03-09,2023-04-08
+D50280,Implementation Deal 280,C1084,P10358,Qualified,2000.0,0.3,600.0,Implementation,Inbound,2023-10-23,2024-01-01
+D50281,Core Platform Deal 281,C1149,P10045,Closed Lost,2000.0,0.0,0.0,Core Platform,Outbound,2023-05-11,2023-07-12
+D50282,Core Platform Deal 282,C1137,P10360,Discovery,2000.0,0.15,300.0,Core Platform,Partner,2023-10-07,2023-12-06
+D50283,AI Module Deal 283,C1145,P10399,Negotiation,2000.0,0.7,1400.0,AI Module,Outbound,2024-09-05,2024-11-09
+D50284,Analytics Add-on Deal 284,C1029,P10146,Qualified,2000.0,0.3,600.0,Analytics Add-on,Inbound,2023-05-10,2023-07-11
+D50285,Core Platform Deal 285,C1140,P10030,Proposal,2000.0,0.5,1000.0,Core Platform,Outbound,2023-08-23,2023-10-24
+D50286,Implementation Deal 286,C1013,P10395,Proposal,2000.0,0.5,1000.0,Implementation,Outbound,2023-06-27,2023-10-16
+D50287,Premium Support Deal 287,C1011,P10435,Proposal,2000.0,0.5,1000.0,Premium Support,Outbound,2023-09-12,2023-11-03
+D50288,Premium Support Deal 288,C1101,P10510,New,2000.0,0.05,100.0,Premium Support,Outbound,2024-01-18,2024-04-16
+D50289,AI Module Deal 289,C1138,P10143,Qualified,2000.0,0.3,600.0,AI Module,Inbound,2023-03-14,2023-07-08
+D50290,Premium Support Deal 290,C1083,P10285,Proposal,2000.0,0.5,1000.0,Premium Support,Outbound,2024-02-05,2024-05-23
+D50291,Core Platform Deal 291,C1109,P10488,Negotiation,2000.0,0.7,1400.0,Core Platform,Outbound,2025-02-09,2025-06-08
+D50292,Premium Support Deal 292,C1032,P10071,Qualified,2000.0,0.3,600.0,Premium Support,Outbound,2024-08-06,2024-10-04
+D50293,Core Platform Deal 293,C1075,P10022,Closed Won,2000.0,1.0,2000.0,Core Platform,Outbound,2023-10-13,2023-12-11
+D50294,Core Platform Deal 294,C1177,P10303,Qualified,2000.0,0.3,600.0,Core Platform,Inbound,2023-08-05,2023-11-22
+D50295,Analytics Add-on Deal 295,C1083,P10283,Qualified,2000.0,0.3,600.0,Analytics Add-on,Outbound,2025-02-03,2025-04-12
+D50296,AI Module Deal 296,C1070,P10214,Negotiation,2000.0,0.7,1400.0,AI Module,Marketplace,2023-11-13,2024-01-26
+D50297,Implementation Deal 297,C1046,P10059,Proposal,2000.0,0.5,1000.0,Implementation,Outbound,2025-10-13,2026-01-28
+D50298,Core Platform Deal 298,C1109,P10307,Closed Lost,2000.0,0.0,0.0,Core Platform,Outbound,2023-10-07,2024-01-10
+D50299,AI Module Deal 299,C1142,P10334,Proposal,2000.0,0.5,1000.0,AI Module,Outbound,2023-09-07,2023-10-18
+D50300,Implementation Deal 300,C1184,P10156,Qualified,2000.0,0.3,600.0,Implementation,Marketplace,2023-06-07,2023-08-07
+D50301,Premium Support Deal 301,C1167,P10563,New,2000.0,0.05,100.0,Premium Support,Marketplace,2024-06-09,2024-09-02
+D50302,AI Module Deal 302,C1102,P10106,Qualified,2000.0,0.3,600.0,AI Module,Outbound,2023-12-18,2024-02-09
+D50303,AI Module Deal 303,C1151,P10377,Discovery,2000.0,0.15,300.0,AI Module,Inbound,2023-12-01,2024-01-12
+D50304,AI Module Deal 304,C1008,P10216,Negotiation,2000.0,0.7,1400.0,AI Module,Event,2025-01-23,2025-03-13
+D50305,Premium Support Deal 305,C1063,P10176,Discovery,2000.0,0.15,300.0,Premium Support,Outbound,2024-01-12,2024-04-29
+D50306,Premium Support Deal 306,C1193,P10152,Discovery,2000.0,0.15,300.0,Premium Support,Outbound,2024-08-23,2024-11-16
+D50307,AI Module Deal 307,C1029,P10146,Discovery,2000.0,0.15,300.0,AI Module,Partner,2024-02-18,2024-05-10
+D50308,Analytics Add-on Deal 308,C1130,P10113,New,2000.0,0.05,100.0,Analytics Add-on,Outbound,2024-03-01,2024-06-06
+D50309,Core Platform Deal 309,C1118,P10555,Discovery,2000.0,0.15,300.0,Core Platform,Inbound,2023-05-22,2023-08-13
+D50310,Premium Support Deal 310,C1159,P10049,Closed Won,2000.0,1.0,2000.0,Premium Support,Partner,2024-02-09,2024-03-28
+D50311,Analytics Add-on Deal 311,C1148,P10340,Negotiation,2000.0,0.7,1400.0,Analytics Add-on,Outbound,2023-11-24,2024-01-20
+D50312,Premium Support Deal 312,C1139,P10323,Proposal,2000.0,0.5,1000.0,Premium Support,Outbound,2023-11-18,2024-02-05
+D50313,AI Module Deal 313,C1125,P10518,Negotiation,2000.0,0.7,1400.0,AI Module,Inbound,2024-04-14,2024-05-15
+D50314,Analytics Add-on Deal 314,C1176,P10088,Discovery,2000.0,0.15,300.0,Analytics Add-on,Outbound,2023-05-14,2023-07-08
+D50315,Implementation Deal 315,C1163,P10537,Closed Won,2000.0,1.0,2000.0,Implementation,Inbound,2023-03-20,2023-05-20
+D50316,Core Platform Deal 316,C1081,P10545,New,2000.0,0.05,100.0,Core Platform,Outbound,2023-03-12,2023-05-06
+D50317,Core Platform Deal 317,C1095,P10187,Discovery,2000.0,0.15,300.0,Core Platform,Outbound,2023-11-09,2024-03-01
+D50318,Premium Support Deal 318,C1003,P10544,Proposal,2000.0,0.5,1000.0,Premium Support,Event,2025-03-07,2025-06-28
+D50319,Core Platform Deal 319,C1084,P10358,New,2000.0,0.05,100.0,Core Platform,Outbound,2023-06-03,2023-09-15
+D50320,Implementation Deal 320,C1193,P10152,Proposal,2000.0,0.5,1000.0,Implementation,Referral,2023-06-10,2023-09-21
+D50321,Analytics Add-on Deal 321,C1184,P10156,Qualified,2000.0,0.3,600.0,Analytics Add-on,Referral,2023-11-16,2024-02-14
+D50322,Analytics Add-on Deal 322,C1178,P10132,Negotiation,2000.0,0.7,1400.0,Analytics Add-on,Outbound,2023-10-05,2023-11-26
+D50323,AI Module Deal 323,C1076,P10312,Qualified,2000.0,0.3,600.0,AI Module,Inbound,2024-06-03,2024-08-08
+D50324,Analytics Add-on Deal 324,C1013,P10395,Discovery,2000.0,0.15,300.0,Analytics Add-on,Partner,2024-02-28,2024-05-08
+D50325,Premium Support Deal 325,C1136,P10011,Proposal,2000.0,0.5,1000.0,Premium Support,Outbound,2023-06-07,2023-08-27
+D50326,Implementation Deal 326,C1118,P10281,Discovery,2000.0,0.15,300.0,Implementation,Inbound,2023-11-30,2024-03-21
+D50327,AI Module Deal 327,C1063,P10225,Qualified,2000.0,0.3,600.0,AI Module,Inbound,2023-04-15,2023-08-04
+D50328,Premium Support Deal 328,C1109,P10271,New,2000.0,0.05,100.0,Premium Support,Referral,2023-11-16,2024-02-02
+D50329,Premium Support Deal 329,C1065,P10449,Proposal,2000.0,0.5,1000.0,Premium Support,Inbound,2023-05-08,2023-07-03
+D50330,Premium Support Deal 330,C1105,P10576,Proposal,2000.0,0.5,1000.0,Premium Support,Inbound,2023-10-09,2023-11-13
+D50331,Core Platform Deal 331,C1180,P10278,Qualified,2000.0,0.3,600.0,Core Platform,Outbound,2023-09-30,2024-01-11
+D50332,Premium Support Deal 332,C1109,P10526,Closed Lost,2000.0,0.0,0.0,Premium Support,Event,2024-06-23,2024-09-11
+D50333,Core Platform Deal 333,C1194,P10262,Closed Won,2000.0,1.0,2000.0,Core Platform,Outbound,2023-05-03,2023-06-10
+D50334,Analytics Add-on Deal 334,C1019,P10489,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Inbound,2024-07-26,2024-10-01
+D50335,Core Platform Deal 335,C1059,P10569,Proposal,2000.0,0.5,1000.0,Core Platform,Inbound,2023-05-27,2023-07-23
+D50336,Premium Support Deal 336,C1116,P10115,Discovery,2000.0,0.15,300.0,Premium Support,Outbound,2023-02-15,2023-04-13
+D50337,Implementation Deal 337,C1058,P10178,Proposal,2000.0,0.5,1000.0,Implementation,Inbound,2024-04-01,2024-07-05
+D50338,Implementation Deal 338,C1124,P10294,Discovery,2000.0,0.15,300.0,Implementation,Outbound,2024-09-04,2024-12-03
+D50339,Analytics Add-on Deal 339,C1099,P10274,New,2000.0,0.05,100.0,Analytics Add-on,Inbound,2024-02-10,2024-04-25
+D50340,Premium Support Deal 340,C1094,P10333,Closed Lost,2000.0,0.0,0.0,Premium Support,Event,2024-05-28,2024-08-19
+D50341,Core Platform Deal 341,C1053,P10235,Proposal,2000.0,0.5,1000.0,Core Platform,Outbound,2025-04-07,2025-07-20
+D50342,Implementation Deal 342,C1037,P10261,Qualified,2000.0,0.3,600.0,Implementation,Inbound,2023-11-27,2024-03-09
+D50343,AI Module Deal 343,C1007,P10485,Discovery,2000.0,0.15,300.0,AI Module,Partner,2024-08-27,2024-11-07
+D50344,Premium Support Deal 344,C1045,P10032,Proposal,2000.0,0.5,1000.0,Premium Support,Inbound,2024-07-27,2024-10-23
+D50345,Premium Support Deal 345,C1100,P10203,New,2000.0,0.05,100.0,Premium Support,Outbound,2024-02-11,2024-03-13
+D50346,AI Module Deal 346,C1138,P10378,New,2000.0,0.05,100.0,AI Module,Partner,2024-08-10,2024-09-23
+D50347,Implementation Deal 347,C1123,P10196,New,2000.0,0.05,100.0,Implementation,Outbound,2023-06-25,2023-08-30
+D50348,AI Module Deal 348,C1070,P10097,Qualified,2000.0,0.3,600.0,AI Module,Outbound,2025-04-17,2025-07-26
+D50349,Analytics Add-on Deal 349,C1165,P10393,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Outbound,2024-02-16,2024-04-05
+D50350,Core Platform Deal 350,C1046,P10059,New,2000.0,0.05,100.0,Core Platform,Inbound,2023-11-18,2024-01-21
+D50351,Core Platform Deal 351,C1142,P10334,Proposal,2000.0,0.5,1000.0,Core Platform,Inbound,2023-06-08,2023-08-10
+D50352,Implementation Deal 352,C1032,P10046,Discovery,2000.0,0.15,300.0,Implementation,Referral,2023-10-21,2024-02-13
+D50353,AI Module Deal 353,C1033,P10507,Proposal,2000.0,0.5,1000.0,AI Module,Outbound,2023-08-20,2023-10-19
+D50354,Premium Support Deal 354,C1131,P10390,Closed Lost,2000.0,0.0,0.0,Premium Support,Inbound,2023-07-10,2023-11-28
+D50355,Premium Support Deal 355,C1068,P10099,Proposal,2000.0,0.5,1000.0,Premium Support,Inbound,2023-12-04,2024-03-29
+D50356,Premium Support Deal 356,C1030,P10326,Closed Won,2000.0,1.0,2000.0,Premium Support,Event,2023-09-13,2023-10-16
+D50357,Analytics Add-on Deal 357,C1118,P10432,Closed Lost,2000.0,0.0,0.0,Analytics Add-on,Marketplace,2023-12-23,2024-01-30
+D50358,Analytics Add-on Deal 358,C1029,P10146,Qualified,2000.0,0.3,600.0,Analytics Add-on,Outbound,2024-02-03,2024-05-26
+D50359,Premium Support Deal 359,C1136,P10069,Proposal,2000.0,0.5,1000.0,Premium Support,Partner,2024-03-24,2024-05-31
+D50360,Implementation Deal 360,C1193,P10369,Negotiation,2000.0,0.7,1400.0,Implementation,Referral,2024-03-01,2024-05-23
+D50361,Analytics Add-on Deal 361,C1030,P10326,Discovery,2000.0,0.15,300.0,Analytics Add-on,Inbound,2024-11-22,2025-01-29
+D50362,Analytics Add-on Deal 362,C1142,P10334,Discovery,2000.0,0.15,300.0,Analytics Add-on,Inbound,2023-07-23,2023-09-07
+D50363,Core Platform Deal 363,C1160,P10431,Closed Lost,2000.0,0.0,0.0,Core Platform,Inbound,2023-12-16,2024-05-25
+D50364,Core Platform Deal 364,C1135,P10528,Proposal,2000.0,0.5,1000.0,Core Platform,Partner,2023-10-12,2023-12-28
+D50365,Implementation Deal 365,C1063,P10176,Discovery,2000.0,0.15,300.0,Implementation,Referral,2023-07-20,2023-09-22
+D50366,Analytics Add-on Deal 366,C1002,P10356,Qualified,2000.0,0.3,600.0,Analytics Add-on,Outbound,2023-12-16,2024-02-15
+D50367,Analytics Add-on Deal 367,C1181,P10317,Negotiation,2000.0,0.7,1400.0,Analytics Add-on,Inbound,2024-06-12,2024-08-27
+D50368,AI Module Deal 368,C1069,P10282,Qualified,2000.0,0.3,600.0,AI Module,Outbound,2023-12-03,2024-02-17
+D50369,Implementation Deal 369,C1025,P10452,Proposal,2000.0,0.5,1000.0,Implementation,Referral,2023-11-25,2024-02-26
+D50370,Implementation Deal 370,C1186,P10242,Negotiation,2000.0,0.7,1400.0,Implementation,Partner,2023-08-13,2023-10-27
+D50371,AI Module Deal 371,C1146,P10137,Proposal,2000.0,0.5,1000.0,AI Module,Inbound,2023-09-17,2023-11-20
+D50372,AI Module Deal 372,C1045,P10032,Qualified,2000.0,0.3,600.0,AI Module,Outbound,2023-08-08,2023-09-23
+D50373,Core Platform Deal 373,C1169,P10050,Negotiation,2000.0,0.7,1400.0,Core Platform,Inbound,2023-08-09,2023-10-19
+D50374,Implementation Deal 374,C1056,P10240,Proposal,2000.0,0.5,1000.0,Implementation,Referral,2024-07-09,2024-09-05
+D50375,Implementation Deal 375,C1142,P10420,Proposal,2000.0,0.5,1000.0,Implementation,Outbound,2023-09-17,2023-12-25
+D50376,AI Module Deal 376,C1135,P10288,Discovery,2000.0,0.15,300.0,AI Module,Inbound,2023-11-10,2023-12-26
+D50377,Premium Support Deal 377,C1199,P10454,Qualified,2000.0,0.3,600.0,Premium Support,Referral,2023-09-18,2024-01-06
+D50378,Premium Support Deal 378,C1042,P10324,Closed Lost,2000.0,0.0,0.0,Premium Support,Inbound,2023-07-09,2023-08-06
+D50379,Core Platform Deal 379,C1178,P10132,New,2000.0,0.05,100.0,Core Platform,Partner,2023-04-21,2023-06-13
+D50380,Premium Support Deal 380,C1065,P10449,Discovery,2000.0,0.15,300.0,Premium Support,Inbound,2024-10-10,2025-01-04
+D50381,Premium Support Deal 381,C1031,P10396,Qualified,2000.0,0.3,600.0,Premium Support,Outbound,2023-01-05,2023-03-25
+D50382,Premium Support Deal 382,C1048,P10192,Negotiation,2000.0,0.7,1400.0,Premium Support,Event,2023-12-01,2024-02-25
+D50383,Analytics Add-on Deal 383,C1135,P10288,New,2000.0,0.05,100.0,Analytics Add-on,Outbound,2023-02-28,2023-05-29
+D50384,Core Platform Deal 384,C1098,P10355,Discovery,2000.0,0.15,300.0,Core Platform,Outbound,2023-10-29,2024-01-05
+D50385,AI Module Deal 385,C1079,P10007,New,2000.0,0.05,100.0,AI Module,Outbound,2023-07-03,2023-09-25
+D50386,Premium Support Deal 386,C1114,P10253,Proposal,3148.0,0.5,1574.0,Premium Support,Inbound,2024-07-02,2024-09-05
+D50387,Analytics Add-on Deal 387,C1070,P10417,Discovery,2000.0,0.15,300.0,Analytics Add-on,Outbound,2024-02-21,2024-04-27
+D50388,Premium Support Deal 388,C1059,P10569,Qualified,2000.0,0.3,600.0,Premium Support,Referral,2023-06-20,2023-08-02
+D50389,Analytics Add-on Deal 389,C1109,P10526,Qualified,2000.0,0.3,600.0,Analytics Add-on,Event,2023-12-07,2024-02-01
+D50390,Core Platform Deal 390,C1045,P10557,Closed Won,2000.0,1.0,2000.0,Core Platform,Partner,2023-09-05,2024-01-20
+D50391,Premium Support Deal 391,C1075,P10230,Qualified,2000.0,0.3,600.0,Premium Support,Outbound,2023-07-10,2023-10-30
+D50392,Analytics Add-on Deal 392,C1057,P10005,New,2000.0,0.05,100.0,Analytics Add-on,Referral,2024-08-07,2024-10-06
+D50393,Implementation Deal 393,C1177,P10080,Qualified,2000.0,0.3,600.0,Implementation,Partner,2023-04-21,2023-08-01
+D50394,Implementation Deal 394,C1132,P10385,Closed Lost,2000.0,0.0,0.0,Implementation,Outbound,2024-06-24,2024-10-18
+D50395,Analytics Add-on Deal 395,C1168,P10130,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Inbound,2023-10-02,2024-01-20
+D50396,Premium Support Deal 396,C1030,P10554,Closed Lost,2000.0,0.0,0.0,Premium Support,Outbound,2023-06-04,2023-09-09
+D50397,Premium Support Deal 397,C1072,P10123,Negotiation,2000.0,0.7,1400.0,Premium Support,Partner,2024-01-14,2024-03-27
+D50398,Core Platform Deal 398,C1123,P10118,New,2000.0,0.05,100.0,Core Platform,Outbound,2024-08-25,2024-11-30
+D50399,Core Platform Deal 399,C1056,P10484,Proposal,2000.0,0.5,1000.0,Core Platform,Referral,2023-05-14,2023-07-30
+D50400,AI Module Deal 400,C1068,P10099,Discovery,2000.0,0.15,300.0,AI Module,Inbound,2024-08-05,2024-10-30
+D50401,Core Platform Deal 401,C1146,P10137,Qualified,2000.0,0.3,600.0,Core Platform,Marketplace,2023-08-02,2023-11-14
+D50402,Premium Support Deal 402,C1002,P10356,Discovery,2000.0,0.15,300.0,Premium Support,Outbound,2024-09-05,2024-10-26
+D50403,AI Module Deal 403,C1026,P10321,Discovery,2000.0,0.15,300.0,AI Module,Outbound,2023-10-11,2023-11-13
+D50404,Core Platform Deal 404,C1058,P10410,Closed Won,2000.0,1.0,2000.0,Core Platform,Inbound,2023-10-04,2023-12-03
+D50405,Analytics Add-on Deal 405,C1131,P10390,Discovery,2000.0,0.15,300.0,Analytics Add-on,Inbound,2023-08-18,2023-11-14
+D50406,Implementation Deal 406,C1158,P10195,Closed Won,2000.0,1.0,2000.0,Implementation,Referral,2023-12-23,2024-06-16
+D50407,Core Platform Deal 407,C1054,P10401,New,2000.0,0.05,100.0,Core Platform,Marketplace,2023-12-11,2024-01-20
+D50408,Core Platform Deal 408,C1044,P10472,New,2000.0,0.05,100.0,Core Platform,Outbound,2023-11-14,2024-01-13
+D50409,Analytics Add-on Deal 409,C1198,P10134,Negotiation,2000.0,0.7,1400.0,Analytics Add-on,Inbound,2023-10-26,2023-12-05
+D50410,Premium Support Deal 410,C1194,P10102,Proposal,2000.0,0.5,1000.0,Premium Support,Outbound,2023-06-17,2023-09-10
+D50411,Analytics Add-on Deal 411,C1050,P10386,Negotiation,2000.0,0.7,1400.0,Analytics Add-on,Inbound,2024-03-23,2024-05-29
+D50412,Core Platform Deal 412,C1043,P10246,Discovery,2000.0,0.15,300.0,Core Platform,Inbound,2024-03-06,2024-04-25
+D50413,Premium Support Deal 413,C1010,P10057,Qualified,2000.0,0.3,600.0,Premium Support,Referral,2023-10-06,2023-11-14
+D50414,AI Module Deal 414,C1106,P10068,Proposal,2000.0,0.5,1000.0,AI Module,Event,2023-04-27,2023-06-21
+D50415,Core Platform Deal 415,C1100,P10284,Proposal,2000.0,0.5,1000.0,Core Platform,Inbound,2023-06-19,2023-07-26
+D50416,Analytics Add-on Deal 416,C1151,P10565,Qualified,2000.0,0.3,600.0,Analytics Add-on,Outbound,2024-05-01,2024-06-07
+D50417,AI Module Deal 417,C1087,P10094,Closed Lost,2000.0,0.0,0.0,AI Module,Inbound,2023-05-22,2023-08-16
+D50418,Implementation Deal 418,C1102,P10106,Proposal,2000.0,0.5,1000.0,Implementation,Inbound,2023-12-28,2024-02-29
+D50419,AI Module Deal 419,C1107,P10455,Closed Won,2000.0,1.0,2000.0,AI Module,Inbound,2024-02-12,2024-07-19
+D50420,Analytics Add-on Deal 420,C1188,P10398,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Outbound,2023-09-01,2023-10-13
+D50421,AI Module Deal 421,C1047,P10087,Proposal,2000.0,0.5,1000.0,AI Module,Inbound,2023-12-05,2024-03-30
+D50422,Analytics Add-on Deal 422,C1045,P10557,New,2000.0,0.05,100.0,Analytics Add-on,Outbound,2024-05-31,2024-09-13
+D50423,Core Platform Deal 423,C1021,P10292,Discovery,2000.0,0.15,300.0,Core Platform,Inbound,2023-10-27,2023-12-17
+D50424,Premium Support Deal 424,C1189,P10570,Negotiation,2000.0,0.7,1400.0,Premium Support,Inbound,2023-07-25,2023-09-19
+D50425,Implementation Deal 425,C1196,P10382,Discovery,2000.0,0.15,300.0,Implementation,Inbound,2023-05-21,2023-08-22
+D50426,Premium Support Deal 426,C1118,P10492,New,2000.0,0.05,100.0,Premium Support,Event,2023-09-09,2023-10-10
+D50427,Premium Support Deal 427,C1130,P10223,Discovery,2000.0,0.15,300.0,Premium Support,Referral,2023-12-01,2024-01-25
+D50428,Premium Support Deal 428,C1129,P10243,Discovery,2000.0,0.15,300.0,Premium Support,Partner,2023-03-07,2023-06-27
+D50429,Analytics Add-on Deal 429,C1030,P10554,Closed Won,2000.0,1.0,2000.0,Analytics Add-on,Outbound,2024-01-21,2024-05-21
+D50430,Analytics Add-on Deal 430,C1007,P10315,Closed Won,2000.0,1.0,2000.0,Analytics Add-on,Outbound,2023-11-11,2024-02-02
+D50431,Implementation Deal 431,C1100,P10203,Qualified,2000.0,0.3,600.0,Implementation,Outbound,2023-10-27,2024-02-17
+D50432,Analytics Add-on Deal 432,C1058,P10384,New,2000.0,0.05,100.0,Analytics Add-on,Inbound,2023-07-22,2023-09-19
+D50433,Analytics Add-on Deal 433,C1115,P10466,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Referral,2024-01-26,2024-03-03
+D50434,Analytics Add-on Deal 434,C1074,P10316,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Outbound,2023-10-01,2023-12-07
+D50435,Analytics Add-on Deal 435,C1119,P10403,Closed Lost,2000.0,0.0,0.0,Analytics Add-on,Outbound,2024-01-03,2024-04-07
+D50436,Core Platform Deal 436,C1019,P10438,Qualified,2000.0,0.3,600.0,Core Platform,Outbound,2023-08-16,2023-11-18
+D50437,Implementation Deal 437,C1025,P10542,Discovery,2000.0,0.15,300.0,Implementation,Outbound,2024-01-22,2024-04-27
+D50438,Analytics Add-on Deal 438,C1018,P10073,Qualified,2000.0,0.3,600.0,Analytics Add-on,Marketplace,2023-11-23,2024-02-06
+D50439,Implementation Deal 439,C1004,P10299,Closed Lost,2000.0,0.0,0.0,Implementation,Outbound,2025-08-21,2025-12-03
+D50440,AI Module Deal 440,C1076,P10312,Proposal,2000.0,0.5,1000.0,AI Module,Outbound,2024-08-13,2024-11-22
+D50441,Core Platform Deal 441,C1133,P10041,Proposal,2000.0,0.5,1000.0,Core Platform,Outbound,2024-01-17,2024-03-29
+D50442,Analytics Add-on Deal 442,C1073,P10277,Discovery,2000.0,0.15,300.0,Analytics Add-on,Marketplace,2025-01-22,2025-04-20
+D50443,Core Platform Deal 443,C1161,P10084,Negotiation,2000.0,0.7,1400.0,Core Platform,Outbound,2023-08-10,2023-10-24
+D50444,Core Platform Deal 444,C1041,P10497,Negotiation,2000.0,0.7,1400.0,Core Platform,Outbound,2024-02-02,2024-05-13
+D50445,AI Module Deal 445,C1026,P10321,Discovery,2000.0,0.15,300.0,AI Module,Inbound,2023-08-30,2023-11-02
+D50446,Implementation Deal 446,C1027,P10535,Qualified,2000.0,0.3,600.0,Implementation,Referral,2024-10-14,2024-12-21
+D50447,Core Platform Deal 447,C1085,P10543,Discovery,2000.0,0.15,300.0,Core Platform,Inbound,2023-07-23,2023-10-11
+D50448,Premium Support Deal 448,C1133,P10041,Discovery,2000.0,0.15,300.0,Premium Support,Outbound,2024-07-06,2024-08-08
+D50449,AI Module Deal 449,C1185,P10354,New,2000.0,0.05,100.0,AI Module,Event,2023-08-07,2023-11-24
+D50450,Premium Support Deal 450,C1176,P10088,Discovery,2000.0,0.15,300.0,Premium Support,Marketplace,2023-03-30,2023-07-14
+D50451,AI Module Deal 451,C1163,P10537,Qualified,2000.0,0.3,600.0,AI Module,Outbound,2024-02-18,2024-06-10
+D50452,Premium Support Deal 452,C1173,P10145,New,2000.0,0.05,100.0,Premium Support,Partner,2024-05-08,2024-07-27
+D50453,Premium Support Deal 453,C1198,P10310,Discovery,2000.0,0.15,300.0,Premium Support,Inbound,2024-04-30,2024-06-03
+D50454,Core Platform Deal 454,C1175,P10583,Closed Won,2000.0,1.0,2000.0,Core Platform,Partner,2023-04-24,2023-07-02
+D50455,Core Platform Deal 455,C1033,P10507,Proposal,2000.0,0.5,1000.0,Core Platform,Outbound,2024-01-20,2024-03-09
+D50456,AI Module Deal 456,C1099,P10274,Proposal,2000.0,0.5,1000.0,AI Module,Outbound,2024-03-07,2024-04-29
+D50457,Implementation Deal 457,C1115,P10160,Qualified,2000.0,0.3,600.0,Implementation,Event,2023-05-25,2023-07-29
+D50458,Core Platform Deal 458,C1015,P10236,Proposal,2000.0,0.5,1000.0,Core Platform,Partner,2024-04-12,2024-06-14
+D50459,Core Platform Deal 459,C1022,P10255,Discovery,2000.0,0.15,300.0,Core Platform,Inbound,2024-03-28,2024-06-19
+D50460,Analytics Add-on Deal 460,C1140,P10030,Negotiation,2000.0,0.7,1400.0,Analytics Add-on,Referral,2024-11-28,2025-01-30
+D50461,Core Platform Deal 461,C1026,P10321,New,2000.0,0.05,100.0,Core Platform,Inbound,2023-02-24,2023-06-16
+D50462,Implementation Deal 462,C1098,P10209,Proposal,2000.0,0.5,1000.0,Implementation,Partner,2023-04-19,2023-06-04
+D50463,Analytics Add-on Deal 463,C1011,P10388,Discovery,2000.0,0.15,300.0,Analytics Add-on,Outbound,2023-07-25,2023-08-28
+D50464,Premium Support Deal 464,C1073,P10075,Negotiation,2000.0,0.7,1400.0,Premium Support,Inbound,2024-10-30,2025-02-25
+D50465,Premium Support Deal 465,C1138,P10397,Qualified,2000.0,0.3,600.0,Premium Support,Outbound,2024-07-29,2024-09-14
+D50466,Analytics Add-on Deal 466,C1109,P10488,Qualified,2000.0,0.3,600.0,Analytics Add-on,Outbound,2024-05-10,2024-08-02
+D50467,Analytics Add-on Deal 467,C1122,P10171,New,2000.0,0.05,100.0,Analytics Add-on,Outbound,2024-04-30,2024-07-21
+D50468,Analytics Add-on Deal 468,C1184,P10156,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Inbound,2024-11-30,2025-02-17
+D50469,AI Module Deal 469,C1026,P10321,Closed Lost,2000.0,0.0,0.0,AI Module,Inbound,2023-06-22,2023-09-16
+D50470,Implementation Deal 470,C1138,P10525,Negotiation,2000.0,0.7,1400.0,Implementation,Referral,2024-06-17,2024-10-03
+D50471,Implementation Deal 471,C1021,P10276,New,2000.0,0.05,100.0,Implementation,Inbound,2025-07-03,2025-09-15
+D50472,Premium Support Deal 472,C1012,P10539,Qualified,2000.0,0.3,600.0,Premium Support,Outbound,2024-07-02,2024-08-13
+D50473,Premium Support Deal 473,C1162,P10480,Closed Won,2000.0,1.0,2000.0,Premium Support,Outbound,2023-08-14,2023-09-13
+D50474,Premium Support Deal 474,C1167,P10586,Qualified,2000.0,0.3,600.0,Premium Support,Inbound,2024-09-21,2025-01-14
+D50475,Core Platform Deal 475,C1111,P10568,Proposal,2000.0,0.5,1000.0,Core Platform,Outbound,2024-05-27,2024-09-17
+D50476,Premium Support Deal 476,C1022,P10280,Closed Won,2000.0,1.0,2000.0,Premium Support,Outbound,2024-02-21,2024-03-19
+D50477,Analytics Add-on Deal 477,C1099,P10274,Closed Won,2000.0,1.0,2000.0,Analytics Add-on,Outbound,2023-05-25,2023-06-28
+D50478,Premium Support Deal 478,C1017,P10043,Qualified,2000.0,0.3,600.0,Premium Support,Outbound,2023-09-17,2023-12-21
+D50479,Analytics Add-on Deal 479,C1122,P10171,Qualified,2000.0,0.3,600.0,Analytics Add-on,Outbound,2023-11-02,2024-01-17
+D50480,AI Module Deal 480,C1030,P10326,Discovery,2000.0,0.15,300.0,AI Module,Outbound,2024-05-12,2024-06-29
+D50481,Core Platform Deal 481,C1026,P10321,Proposal,2000.0,0.5,1000.0,Core Platform,Partner,2023-12-16,2024-02-28
+D50482,Core Platform Deal 482,C1149,P10045,Discovery,2000.0,0.15,300.0,Core Platform,Inbound,2023-10-06,2023-12-11
+D50483,Implementation Deal 483,C1039,P10241,Discovery,2000.0,0.15,300.0,Implementation,Marketplace,2024-07-18,2024-10-09
+D50484,AI Module Deal 484,C1167,P10586,Discovery,2000.0,0.15,300.0,AI Module,Outbound,2023-05-24,2023-06-28
+D50485,Analytics Add-on Deal 485,C1160,P10286,New,2000.0,0.05,100.0,Analytics Add-on,Event,2023-06-18,2023-07-31
+D50486,AI Module Deal 486,C1183,P10578,Proposal,2000.0,0.5,1000.0,AI Module,Outbound,2023-12-02,2024-01-04
+D50487,Core Platform Deal 487,C1172,P10163,Proposal,2000.0,0.5,1000.0,Core Platform,Outbound,2023-08-20,2023-12-13
+D50488,Analytics Add-on Deal 488,C1135,P10153,Qualified,2000.0,0.3,600.0,Analytics Add-on,Event,2024-08-29,2024-11-21
+D50489,AI Module Deal 489,C1117,P10437,Qualified,2000.0,0.3,600.0,AI Module,Inbound,2023-06-16,2023-08-18
+D50490,Core Platform Deal 490,C1139,P10252,Closed Won,2000.0,1.0,2000.0,Core Platform,Inbound,2023-07-05,2023-08-15
+D50491,Analytics Add-on Deal 491,C1047,P10343,New,2000.0,0.05,100.0,Analytics Add-on,Inbound,2023-02-11,2023-03-19
+D50492,Analytics Add-on Deal 492,C1051,P10513,Negotiation,2000.0,0.7,1400.0,Analytics Add-on,Marketplace,2024-02-23,2024-03-26
+D50493,Core Platform Deal 493,C1172,P10267,Closed Won,2000.0,1.0,2000.0,Core Platform,Outbound,2023-10-08,2023-10-24
+D50494,Analytics Add-on Deal 494,C1109,P10488,Qualified,2000.0,0.3,600.0,Analytics Add-on,Outbound,2023-06-01,2023-09-18
+D50495,Core Platform Deal 495,C1151,P10565,Qualified,2000.0,0.3,600.0,Core Platform,Referral,2023-10-23,2023-12-16
+D50496,Premium Support Deal 496,C1161,P10084,Closed Lost,2000.0,0.0,0.0,Premium Support,Outbound,2025-07-24,2025-10-06
+D50497,Premium Support Deal 497,C1175,P10304,Discovery,2000.0,0.15,300.0,Premium Support,Referral,2023-07-24,2023-11-09
+D50498,Analytics Add-on Deal 498,C1073,P10370,Qualified,2000.0,0.3,600.0,Analytics Add-on,Outbound,2023-09-16,2023-11-08
+D50499,Analytics Add-on Deal 499,C1075,P10230,Qualified,2000.0,0.3,600.0,Analytics Add-on,Partner,2023-06-19,2023-08-02
+D50500,Core Platform Deal 500,C1016,P10110,Discovery,2000.0,0.15,300.0,Core Platform,Inbound,2023-04-30,2023-06-12
+D50501,Analytics Add-on Deal 501,C1163,P10200,Negotiation,2000.0,0.7,1400.0,Analytics Add-on,Inbound,2024-04-14,2024-07-06
+D50502,Implementation Deal 502,C1194,P10074,Closed Won,2000.0,1.0,2000.0,Implementation,Outbound,2023-04-01,2023-08-27
+D50503,Premium Support Deal 503,C1071,P10520,Negotiation,2000.0,0.7,1400.0,Premium Support,Outbound,2024-06-07,2024-09-22
+D50504,Analytics Add-on Deal 504,C1156,P10309,Discovery,2000.0,0.15,300.0,Analytics Add-on,Outbound,2024-06-12,2024-09-30
+D50505,Analytics Add-on Deal 505,C1005,P10155,New,2000.0,0.05,100.0,Analytics Add-on,Outbound,2024-01-20,2024-03-07
+D50506,AI Module Deal 506,C1026,P10321,Proposal,2000.0,0.5,1000.0,AI Module,Inbound,2023-10-17,2023-12-05
+D50507,Analytics Add-on Deal 507,C1173,P10425,New,2000.0,0.05,100.0,Analytics Add-on,Outbound,2023-12-08,2024-03-08
+D50508,Implementation Deal 508,C1145,P10399,Proposal,2000.0,0.5,1000.0,Implementation,Outbound,2023-03-27,2023-07-15
+D50509,Premium Support Deal 509,C1101,P10510,Qualified,2000.0,0.3,600.0,Premium Support,Inbound,2024-03-07,2024-06-24
+D50510,AI Module Deal 510,C1147,P10598,Proposal,2000.0,0.5,1000.0,AI Module,Outbound,2024-05-15,2024-07-23
+D50511,Core Platform Deal 511,C1021,P10292,Proposal,2000.0,0.5,1000.0,Core Platform,Outbound,2023-12-22,2024-02-28
+D50512,Core Platform Deal 512,C1052,P10107,Qualified,2000.0,0.3,600.0,Core Platform,Outbound,2024-02-02,2024-04-23
+D50513,Premium Support Deal 513,C1157,P10189,Discovery,2000.0,0.15,300.0,Premium Support,Inbound,2023-09-09,2023-11-09
+D50514,Core Platform Deal 514,C1183,P10474,Discovery,2000.0,0.15,300.0,Core Platform,Event,2025-01-16,2025-04-28
+D50515,Implementation Deal 515,C1107,P10455,Qualified,2000.0,0.3,600.0,Implementation,Outbound,2024-01-28,2024-03-24
+D50516,Analytics Add-on Deal 516,C1185,P10220,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Inbound,2024-02-11,2024-05-02
+D50517,Premium Support Deal 517,C1091,P10194,Negotiation,2000.0,0.7,1400.0,Premium Support,Outbound,2024-07-05,2024-10-05
+D50518,AI Module Deal 518,C1146,P10061,Negotiation,2000.0,0.7,1400.0,AI Module,Partner,2024-01-10,2024-04-22
+D50519,Analytics Add-on Deal 519,C1143,P10222,Closed Lost,2000.0,0.0,0.0,Analytics Add-on,Outbound,2025-01-01,2025-02-01
+D50520,Core Platform Deal 520,C1191,P10546,Discovery,2000.0,0.15,300.0,Core Platform,Partner,2023-12-09,2024-02-25
+D50521,Core Platform Deal 521,C1008,P10216,New,2000.0,0.05,100.0,Core Platform,Inbound,2023-10-10,2024-01-28
+D50522,AI Module Deal 522,C1081,P10599,Discovery,2000.0,0.15,300.0,AI Module,Partner,2023-10-02,2024-01-21
+D50523,Implementation Deal 523,C1053,P10121,Negotiation,2000.0,0.7,1400.0,Implementation,Outbound,2023-09-21,2023-11-12
+D50524,AI Module Deal 524,C1135,P10153,Qualified,2000.0,0.3,600.0,AI Module,Inbound,2024-10-30,2025-02-08
+D50525,Premium Support Deal 525,C1159,P10352,Negotiation,2000.0,0.7,1400.0,Premium Support,Outbound,2024-06-22,2024-08-03
+D50526,AI Module Deal 526,C1012,P10336,Qualified,2000.0,0.3,600.0,AI Module,Marketplace,2024-04-04,2024-05-26
+D50527,Core Platform Deal 527,C1052,P10491,Closed Won,2000.0,1.0,2000.0,Core Platform,Referral,2024-07-18,2024-09-27
+D50528,Implementation Deal 528,C1194,P10264,Closed Lost,2000.0,0.0,0.0,Implementation,Outbound,2025-06-21,2025-11-30
+D50529,Implementation Deal 529,C1034,P10338,New,2000.0,0.05,100.0,Implementation,Inbound,2023-04-07,2023-07-31
+D50530,AI Module Deal 530,C1035,P10450,Qualified,2000.0,0.3,600.0,AI Module,Outbound,2024-01-24,2024-04-14
+D50531,Premium Support Deal 531,C1136,P10011,Proposal,2000.0,0.5,1000.0,Premium Support,Inbound,2024-01-22,2024-03-14
+D50532,Core Platform Deal 532,C1125,P10048,Discovery,2000.0,0.15,300.0,Core Platform,Inbound,2024-03-20,2024-05-23
+D50533,Analytics Add-on Deal 533,C1196,P10382,Qualified,2000.0,0.3,600.0,Analytics Add-on,Outbound,2025-05-12,2025-08-16
+D50534,Implementation Deal 534,C1071,P10520,Proposal,2000.0,0.5,1000.0,Implementation,Event,2024-01-30,2024-04-02
+D50535,AI Module Deal 535,C1183,P10578,Discovery,2000.0,0.15,300.0,AI Module,Outbound,2024-10-21,2024-12-22
+D50536,Premium Support Deal 536,C1152,P10394,Proposal,2000.0,0.5,1000.0,Premium Support,Inbound,2024-02-07,2024-04-22
+D50537,Premium Support Deal 537,C1068,P10099,Proposal,2000.0,0.5,1000.0,Premium Support,Outbound,2024-03-15,2024-07-03
+D50538,Core Platform Deal 538,C1106,P10186,New,2000.0,0.05,100.0,Core Platform,Event,2023-10-15,2023-12-28
+D50539,Implementation Deal 539,C1074,P10453,Qualified,2000.0,0.3,600.0,Implementation,Referral,2023-05-28,2023-07-15
+D50540,Core Platform Deal 540,C1121,P10051,Discovery,2000.0,0.15,300.0,Core Platform,Outbound,2025-04-17,2025-08-11
+D50541,Analytics Add-on Deal 541,C1138,P10378,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Marketplace,2024-02-25,2024-04-09
+D50542,Analytics Add-on Deal 542,C1068,P10099,Discovery,2000.0,0.15,300.0,Analytics Add-on,Referral,2024-03-16,2024-07-01
+D50543,Analytics Add-on Deal 543,C1144,P10587,Closed Won,2000.0,1.0,2000.0,Analytics Add-on,Inbound,2024-03-01,2024-05-20
+D50544,Premium Support Deal 544,C1126,P10366,Qualified,2000.0,0.3,600.0,Premium Support,Outbound,2024-08-10,2024-10-17
+D50545,Implementation Deal 545,C1096,P10008,Discovery,2000.0,0.15,300.0,Implementation,Marketplace,2023-07-27,2023-09-12
+D50546,Core Platform Deal 546,C1134,P10275,Qualified,2000.0,0.3,600.0,Core Platform,Outbound,2023-06-05,2023-09-12
+D50547,Core Platform Deal 547,C1093,P10244,Qualified,2000.0,0.3,600.0,Core Platform,Inbound,2023-05-27,2023-08-23
+D50548,Analytics Add-on Deal 548,C1094,P10486,Qualified,2000.0,0.3,600.0,Analytics Add-on,Outbound,2023-07-26,2023-09-25
+D50549,Implementation Deal 549,C1064,P10415,Proposal,2000.0,0.5,1000.0,Implementation,Outbound,2023-03-01,2023-04-20
+D50550,Implementation Deal 550,C1029,P10146,Qualified,2000.0,0.3,600.0,Implementation,Marketplace,2024-02-29,2024-05-08
+D50551,AI Module Deal 551,C1011,P10388,New,2000.0,0.05,100.0,AI Module,Outbound,2023-08-26,2023-10-21
+D50552,Implementation Deal 552,C1079,P10129,New,2000.0,0.05,100.0,Implementation,Outbound,2023-11-05,2023-12-06
+D50553,Implementation Deal 553,C1042,P10434,Proposal,2000.0,0.5,1000.0,Implementation,Partner,2024-07-16,2024-11-02
+D50554,Core Platform Deal 554,C1135,P10528,Qualified,2000.0,0.3,600.0,Core Platform,Outbound,2025-09-13,2025-11-20
+D50555,Implementation Deal 555,C1037,P10261,Discovery,2000.0,0.15,300.0,Implementation,Inbound,2023-08-27,2023-12-20
+D50556,Implementation Deal 556,C1180,P10577,Negotiation,2000.0,0.7,1400.0,Implementation,Event,2023-09-01,2023-11-25
+D50557,Core Platform Deal 557,C1183,P10442,Qualified,2000.0,0.3,600.0,Core Platform,Outbound,2024-01-02,2024-02-13
+D50558,Implementation Deal 558,C1024,P10362,Negotiation,2000.0,0.7,1400.0,Implementation,Outbound,2023-11-13,2024-02-06
+D50559,Core Platform Deal 559,C1101,P10510,Discovery,2000.0,0.15,300.0,Core Platform,Outbound,2026-01-18,2026-04-23
+D50560,AI Module Deal 560,C1156,P10219,New,2000.0,0.05,100.0,AI Module,Inbound,2023-04-27,2023-08-12
+D50561,Premium Support Deal 561,C1102,P10106,Closed Lost,2000.0,0.0,0.0,Premium Support,Event,2024-03-11,2024-05-20
+D50562,Core Platform Deal 562,C1144,P10037,Qualified,2000.0,0.3,600.0,Core Platform,Outbound,2023-08-24,2023-10-20
+D50563,Core Platform Deal 563,C1059,P10569,Negotiation,2000.0,0.7,1400.0,Core Platform,Outbound,2023-12-21,2024-03-23
+D50564,Implementation Deal 564,C1181,P10317,Discovery,2000.0,0.15,300.0,Implementation,Inbound,2023-11-23,2024-03-02
+D50565,Core Platform Deal 565,C1029,P10146,Proposal,2000.0,0.5,1000.0,Core Platform,Outbound,2024-08-01,2024-11-20
+D50566,Analytics Add-on Deal 566,C1169,P10050,Closed Won,2000.0,1.0,2000.0,Analytics Add-on,Partner,2024-02-18,2024-06-30
+D50567,Analytics Add-on Deal 567,C1148,P10269,New,2000.0,0.05,100.0,Analytics Add-on,Referral,2023-12-28,2024-03-07
+D50568,AI Module Deal 568,C1061,P10228,Negotiation,2000.0,0.7,1400.0,AI Module,Event,2024-11-11,2024-12-14
+D50569,Core Platform Deal 569,C1097,P10502,Proposal,2000.0,0.5,1000.0,Core Platform,Outbound,2024-01-09,2024-04-04
+D50570,Implementation Deal 570,C1043,P10246,Proposal,2000.0,0.5,1000.0,Implementation,Referral,2023-04-03,2023-06-01
+D50571,Implementation Deal 571,C1044,P10036,Qualified,2000.0,0.3,600.0,Implementation,Outbound,2024-06-10,2024-10-05
+D50572,Premium Support Deal 572,C1075,P10230,Closed Won,2000.0,1.0,2000.0,Premium Support,Partner,2024-03-19,2024-06-25
+D50573,AI Module Deal 573,C1184,P10156,New,2000.0,0.05,100.0,AI Module,Referral,2024-09-13,2024-11-27
+D50574,Implementation Deal 574,C1166,P10592,Discovery,2000.0,0.15,300.0,Implementation,Outbound,2024-06-04,2024-08-28
+D50575,Premium Support Deal 575,C1065,P10446,Closed Won,2000.0,1.0,2000.0,Premium Support,Outbound,2023-08-11,2024-01-31
+D50576,Implementation Deal 576,C1001,P10314,Negotiation,2000.0,0.7,1400.0,Implementation,Inbound,2023-01-28,2023-05-25
+D50577,Premium Support Deal 577,C1158,P10347,New,2000.0,0.05,100.0,Premium Support,Outbound,2024-08-13,2024-09-18
+D50578,Analytics Add-on Deal 578,C1067,P10363,Qualified,2000.0,0.3,600.0,Analytics Add-on,Marketplace,2024-01-04,2024-05-02
+D50579,Analytics Add-on Deal 579,C1172,P10140,Qualified,2000.0,0.3,600.0,Analytics Add-on,Inbound,2023-09-11,2023-12-26
+D50580,Implementation Deal 580,C1031,P10595,Qualified,2000.0,0.3,600.0,Implementation,Inbound,2023-08-27,2023-11-18
+D50581,AI Module Deal 581,C1119,P10124,Discovery,2000.0,0.15,300.0,AI Module,Inbound,2024-02-08,2024-03-16
+D50582,Core Platform Deal 582,C1026,P10321,Proposal,2000.0,0.5,1000.0,Core Platform,Referral,2023-10-04,2023-12-27
+D50583,AI Module Deal 583,C1029,P10146,Discovery,2000.0,0.15,300.0,AI Module,Outbound,2023-06-10,2023-09-16
+D50584,AI Module Deal 584,C1080,P10249,Negotiation,2000.0,0.7,1400.0,AI Module,Inbound,2023-05-25,2023-08-06
+D50585,Core Platform Deal 585,C1025,P10095,Negotiation,2000.0,0.7,1400.0,Core Platform,Outbound,2023-11-25,2024-01-06
+D50586,Analytics Add-on Deal 586,C1049,P10389,Qualified,2000.0,0.3,600.0,Analytics Add-on,Outbound,2023-08-04,2023-09-22
+D50587,Analytics Add-on Deal 587,C1066,P10172,Discovery,2000.0,0.15,300.0,Analytics Add-on,Outbound,2023-07-06,2023-10-21
+D50588,Core Platform Deal 588,C1189,P10072,Discovery,2000.0,0.15,300.0,Core Platform,Referral,2025-01-06,2025-03-08
+D50589,Premium Support Deal 589,C1068,P10099,Qualified,2000.0,0.3,600.0,Premium Support,Outbound,2023-07-20,2023-10-17
+D50590,AI Module Deal 590,C1092,P10085,Proposal,2000.0,0.5,1000.0,AI Module,Outbound,2024-03-29,2024-06-16
+D50591,Implementation Deal 591,C1151,P10348,Discovery,2000.0,0.15,300.0,Implementation,Inbound,2024-04-28,2024-06-23
+D50592,Analytics Add-on Deal 592,C1142,P10334,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Inbound,2023-06-25,2023-08-18
+D50593,Implementation Deal 593,C1038,P10015,Qualified,2000.0,0.3,600.0,Implementation,Outbound,2023-06-29,2023-09-18
+D50594,Core Platform Deal 594,C1089,P10254,Discovery,2000.0,0.15,300.0,Core Platform,Outbound,2023-06-11,2023-09-16
+D50595,Implementation Deal 595,C1155,P10065,New,2000.0,0.05,100.0,Implementation,Outbound,2023-08-16,2023-10-05
+D50596,Implementation Deal 596,C1066,P10172,New,2000.0,0.05,100.0,Implementation,Inbound,2024-03-17,2024-05-03
+D50597,AI Module Deal 597,C1155,P10441,Discovery,2000.0,0.15,300.0,AI Module,Inbound,2023-12-03,2024-02-09
+D50598,Core Platform Deal 598,C1027,P10381,Qualified,2000.0,0.3,600.0,Core Platform,Partner,2024-08-18,2024-10-01
+D50599,Implementation Deal 599,C1109,P10307,Negotiation,2000.0,0.7,1400.0,Implementation,Outbound,2024-05-11,2024-08-01
+D50600,Analytics Add-on Deal 600,C1128,P10083,Negotiation,2000.0,0.7,1400.0,Analytics Add-on,Referral,2024-06-06,2024-08-12
+D50601,Core Platform Deal 601,C1045,P10557,Discovery,2000.0,0.15,300.0,Core Platform,Partner,2024-10-13,2024-12-29
+D50602,Analytics Add-on Deal 602,C1102,P10106,Discovery,2000.0,0.15,300.0,Analytics Add-on,Outbound,2023-11-27,2024-02-16
+D50603,Premium Support Deal 603,C1028,P10114,Discovery,2000.0,0.15,300.0,Premium Support,Referral,2024-02-16,2024-06-12
+D50604,Implementation Deal 604,C1180,P10477,Discovery,2000.0,0.15,300.0,Implementation,Outbound,2024-07-15,2024-10-24
+D50605,Core Platform Deal 605,C1016,P10096,Qualified,2000.0,0.3,600.0,Core Platform,Inbound,2024-09-16,2024-11-12
+D50606,Analytics Add-on Deal 606,C1132,P10407,Qualified,2000.0,0.3,600.0,Analytics Add-on,Outbound,2024-03-10,2024-07-02
+D50607,Implementation Deal 607,C1128,P10083,Discovery,2000.0,0.15,300.0,Implementation,Outbound,2023-04-12,2023-05-27
+D50608,AI Module Deal 608,C1174,P10077,New,2000.0,0.05,100.0,AI Module,Outbound,2025-07-14,2025-08-28
+D50609,Analytics Add-on Deal 609,C1136,P10596,New,2000.0,0.05,100.0,Analytics Add-on,Outbound,2023-11-23,2024-01-26
+D50610,Analytics Add-on Deal 610,C1078,P10168,New,2000.0,0.05,100.0,Analytics Add-on,Outbound,2023-09-12,2023-10-28
+D50611,Premium Support Deal 611,C1047,P10151,Proposal,2000.0,0.5,1000.0,Premium Support,Inbound,2023-07-25,2023-11-04
+D50612,AI Module Deal 612,C1164,P10028,Discovery,2000.0,0.15,300.0,AI Module,Inbound,2024-05-22,2024-08-11
+D50613,Premium Support Deal 613,C1070,P10214,Qualified,2000.0,0.3,600.0,Premium Support,Inbound,2024-03-15,2024-07-04
+D50614,AI Module Deal 614,C1142,P10063,Proposal,2000.0,0.5,1000.0,AI Module,Inbound,2023-07-27,2023-09-06
+D50615,Analytics Add-on Deal 615,C1087,P10549,Closed Won,2000.0,1.0,2000.0,Analytics Add-on,Outbound,2023-04-17,2023-07-23
+D50616,Premium Support Deal 616,C1010,P10501,Closed Won,2000.0,1.0,2000.0,Premium Support,Outbound,2023-07-25,2023-09-25
+D50617,Implementation Deal 617,C1070,P10097,Negotiation,2000.0,0.7,1400.0,Implementation,Inbound,2024-06-13,2024-08-03
+D50618,AI Module Deal 618,C1101,P10510,New,2000.0,0.05,100.0,AI Module,Event,2023-12-11,2024-02-27
+D50619,Analytics Add-on Deal 619,C1093,P10444,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Partner,2023-05-09,2023-07-29
+D50620,Core Platform Deal 620,C1165,P10547,Negotiation,2000.0,0.7,1400.0,Core Platform,Outbound,2023-07-15,2023-10-31
+D50621,AI Module Deal 621,C1167,P10586,New,2000.0,0.05,100.0,AI Module,Referral,2023-11-12,2023-12-12
+D50622,AI Module Deal 622,C1173,P10469,Qualified,2000.0,0.3,600.0,AI Module,Outbound,2024-01-12,2024-04-16
+D50623,Implementation Deal 623,C1096,P10008,Negotiation,2000.0,0.7,1400.0,Implementation,Inbound,2023-09-16,2023-12-18
+D50624,AI Module Deal 624,C1181,P10175,Qualified,2000.0,0.3,600.0,AI Module,Event,2024-01-31,2024-03-08
+D50625,AI Module Deal 625,C1171,P10567,New,2000.0,0.05,100.0,AI Module,Inbound,2024-05-11,2024-09-03
+D50626,Implementation Deal 626,C1119,P10124,New,2000.0,0.05,100.0,Implementation,Event,2023-10-04,2023-11-27
+D50627,Implementation Deal 627,C1198,P10310,Qualified,2000.0,0.3,600.0,Implementation,Outbound,2024-11-11,2025-02-14
+D50628,Premium Support Deal 628,C1031,P10595,New,2000.0,0.05,100.0,Premium Support,Outbound,2023-07-03,2023-10-13
+D50629,Analytics Add-on Deal 629,C1010,P10057,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Outbound,2023-06-06,2023-09-16
+D50630,Analytics Add-on Deal 630,C1089,P10254,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Outbound,2024-10-10,2025-01-24
+D50631,Premium Support Deal 631,C1126,P10217,New,2000.0,0.05,100.0,Premium Support,Inbound,2023-02-16,2023-05-26
+D50632,Analytics Add-on Deal 632,C1135,P10528,Closed Won,2000.0,1.0,2000.0,Analytics Add-on,Outbound,2023-08-12,2023-11-28
+D50633,AI Module Deal 633,C1108,P10013,Qualified,2000.0,0.3,600.0,AI Module,Referral,2023-09-13,2023-12-30
+D50634,Premium Support Deal 634,C1027,P10535,New,2000.0,0.05,100.0,Premium Support,Outbound,2024-05-09,2024-07-28
+D50635,Premium Support Deal 635,C1001,P10250,Negotiation,2000.0,0.7,1400.0,Premium Support,Inbound,2023-04-18,2023-07-09
+D50636,Analytics Add-on Deal 636,C1106,P10186,Negotiation,2000.0,0.7,1400.0,Analytics Add-on,Outbound,2024-01-26,2024-03-10
+D50637,Core Platform Deal 637,C1103,P10421,Proposal,2000.0,0.5,1000.0,Core Platform,Partner,2023-12-11,2024-02-28
+D50638,Analytics Add-on Deal 638,C1020,P10405,Negotiation,2000.0,0.7,1400.0,Analytics Add-on,Outbound,2025-04-28,2025-08-06
+D50639,Core Platform Deal 639,C1059,P10569,Proposal,2000.0,0.5,1000.0,Core Platform,Outbound,2023-07-08,2023-10-20
+D50640,Premium Support Deal 640,C1138,P10397,Closed Won,2000.0,1.0,2000.0,Premium Support,Marketplace,2024-03-28,2024-07-24
+D50641,Core Platform Deal 641,C1188,P10398,Qualified,2000.0,0.3,600.0,Core Platform,Outbound,2023-10-18,2023-12-24
+D50642,AI Module Deal 642,C1180,P10477,Negotiation,2000.0,0.7,1400.0,AI Module,Outbound,2023-12-01,2024-02-08
+D50643,Implementation Deal 643,C1087,P10478,Closed Lost,2000.0,0.0,0.0,Implementation,Partner,2023-08-05,2023-12-12
+D50644,Core Platform Deal 644,C1095,P10187,Proposal,2000.0,0.5,1000.0,Core Platform,Referral,2024-04-29,2024-07-06
+D50645,Implementation Deal 645,C1019,P10169,New,2000.0,0.05,100.0,Implementation,Inbound,2024-06-29,2024-10-10
+D50646,AI Module Deal 646,C1062,P10591,Qualified,2000.0,0.3,600.0,AI Module,Inbound,2024-01-29,2024-03-15
+D50647,Implementation Deal 647,C1038,P10207,Proposal,2000.0,0.5,1000.0,Implementation,Referral,2026-06-18,2026-07-24
+D50648,AI Module Deal 648,C1154,P10273,New,2000.0,0.05,100.0,AI Module,Inbound,2023-09-21,2023-11-28
+D50649,Implementation Deal 649,C1025,P10452,Closed Lost,2000.0,0.0,0.0,Implementation,Event,2024-05-18,2024-07-06
+D50650,Implementation Deal 650,C1135,P10528,New,2000.0,0.05,100.0,Implementation,Inbound,2024-12-12,2025-03-02
+D50651,Analytics Add-on Deal 651,C1126,P10217,New,2000.0,0.05,100.0,Analytics Add-on,Outbound,2024-03-16,2024-05-31
+D50652,Core Platform Deal 652,C1166,P10058,Closed Won,2000.0,1.0,2000.0,Core Platform,Inbound,2024-07-24,2024-09-12
+D50653,Implementation Deal 653,C1026,P10321,Qualified,2000.0,0.3,600.0,Implementation,Referral,2025-01-30,2025-05-03
+D50654,Premium Support Deal 654,C1175,P10320,New,2000.0,0.05,100.0,Premium Support,Event,2024-03-27,2024-07-23
+D50655,Analytics Add-on Deal 655,C1068,P10099,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Outbound,2024-07-03,2024-08-14
+D50656,Core Platform Deal 656,C1000,P10289,Proposal,2000.0,0.5,1000.0,Core Platform,Event,2023-07-09,2023-08-25
+D50657,Analytics Add-on Deal 657,C1052,P10107,New,2000.0,0.05,100.0,Analytics Add-on,Inbound,2023-02-12,2023-04-03
+D50658,Core Platform Deal 658,C1004,P10299,Closed Lost,2000.0,0.0,0.0,Core Platform,Inbound,2024-03-31,2024-08-04
+D50659,AI Module Deal 659,C1012,P10593,Qualified,2000.0,0.3,600.0,AI Module,Partner,2023-09-29,2024-01-01
+D50660,Implementation Deal 660,C1152,P10373,Qualified,2000.0,0.3,600.0,Implementation,Partner,2023-10-25,2023-12-01
+D50661,Premium Support Deal 661,C1145,P10313,Qualified,2000.0,0.3,600.0,Premium Support,Partner,2023-10-01,2023-12-17
+D50662,Analytics Add-on Deal 662,C1049,P10509,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Referral,2023-12-09,2024-04-01
+D50663,Analytics Add-on Deal 663,C1159,P10512,Discovery,2000.0,0.15,300.0,Analytics Add-on,Outbound,2024-01-13,2024-03-25
+D50664,Analytics Add-on Deal 664,C1058,P10433,Discovery,2000.0,0.15,300.0,Analytics Add-on,Inbound,2024-05-13,2024-08-03
+D50665,Analytics Add-on Deal 665,C1119,P10403,Qualified,2000.0,0.3,600.0,Analytics Add-on,Event,2024-03-08,2024-06-30
+D50666,Implementation Deal 666,C1035,P10540,Negotiation,2000.0,0.7,1400.0,Implementation,Outbound,2023-05-09,2023-07-04
+D50667,Core Platform Deal 667,C1078,P10159,New,2000.0,0.05,100.0,Core Platform,Outbound,2024-07-06,2024-08-23
+D50668,Implementation Deal 668,C1096,P10008,Proposal,2000.0,0.5,1000.0,Implementation,Outbound,2025-07-04,2025-08-25
+D50669,AI Module Deal 669,C1004,P10019,Negotiation,2000.0,0.7,1400.0,AI Module,Inbound,2023-10-08,2023-12-26
+D50670,Implementation Deal 670,C1021,P10276,New,2000.0,0.05,100.0,Implementation,Partner,2024-04-02,2024-06-21
+D50671,Implementation Deal 671,C1106,P10186,New,2000.0,0.05,100.0,Implementation,Inbound,2024-03-06,2024-05-17
+D50672,AI Module Deal 672,C1193,P10369,Discovery,2000.0,0.15,300.0,AI Module,Referral,2023-04-09,2023-06-28
+D50673,Implementation Deal 673,C1182,P10575,Proposal,2000.0,0.5,1000.0,Implementation,Outbound,2023-10-20,2024-01-26
+D50674,Core Platform Deal 674,C1190,P10383,New,2000.0,0.05,100.0,Core Platform,Outbound,2023-05-22,2023-07-31
+D50675,Premium Support Deal 675,C1136,P10596,Qualified,2000.0,0.3,600.0,Premium Support,Outbound,2023-11-24,2024-03-04
+D50676,AI Module Deal 676,C1129,P10553,Qualified,2000.0,0.3,600.0,AI Module,Inbound,2023-10-15,2023-11-24
+D50677,Analytics Add-on Deal 677,C1054,P10401,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Outbound,2024-02-08,2024-05-27
+D50678,Core Platform Deal 678,C1165,P10439,Discovery,2000.0,0.15,300.0,Core Platform,Outbound,2023-08-25,2023-12-20
+D50679,Premium Support Deal 679,C1070,P10097,Qualified,2000.0,0.3,600.0,Premium Support,Outbound,2023-03-10,2023-07-02
+D50680,Core Platform Deal 680,C1107,P10042,Negotiation,2000.0,0.7,1400.0,Core Platform,Inbound,2023-07-01,2023-09-20
+D50681,Core Platform Deal 681,C1167,P10563,Closed Lost,2000.0,0.0,0.0,Core Platform,Inbound,2023-08-14,2024-01-26
+D50682,Analytics Add-on Deal 682,C1185,P10220,Closed Won,2000.0,1.0,2000.0,Analytics Add-on,Inbound,2024-06-15,2024-08-17
+D50683,Premium Support Deal 683,C1015,P10236,Proposal,2000.0,0.5,1000.0,Premium Support,Outbound,2023-07-31,2023-10-06
+D50684,Core Platform Deal 684,C1121,P10270,Qualified,2000.0,0.3,600.0,Core Platform,Inbound,2025-06-04,2025-08-19
+D50685,Analytics Add-on Deal 685,C1078,P10159,Discovery,2000.0,0.15,300.0,Analytics Add-on,Partner,2024-06-08,2024-09-17
+D50686,AI Module Deal 686,C1113,P10349,New,2000.0,0.05,100.0,AI Module,Outbound,2023-06-13,2023-07-19
+D50687,Analytics Add-on Deal 687,C1039,P10521,New,2000.0,0.05,100.0,Analytics Add-on,Referral,2023-08-21,2023-11-24
+D50688,Implementation Deal 688,C1091,P10215,Proposal,2000.0,0.5,1000.0,Implementation,Partner,2024-06-17,2024-10-01
+D50689,Analytics Add-on Deal 689,C1181,P10402,Discovery,2000.0,0.15,300.0,Analytics Add-on,Inbound,2023-08-18,2023-11-17
+D50690,Analytics Add-on Deal 690,C1116,P10487,Discovery,2000.0,0.15,300.0,Analytics Add-on,Partner,2023-06-21,2023-10-15
+D50691,Analytics Add-on Deal 691,C1048,P10192,Closed Lost,2000.0,0.0,0.0,Analytics Add-on,Outbound,2023-07-17,2024-01-04
+D50692,Core Platform Deal 692,C1178,P10481,Discovery,2000.0,0.15,300.0,Core Platform,Event,2023-10-14,2023-12-20
+D50693,Premium Support Deal 693,C1142,P10420,New,2000.0,0.05,100.0,Premium Support,Event,2023-06-19,2023-10-10
+D50694,Analytics Add-on Deal 694,C1133,P10218,New,2000.0,0.05,100.0,Analytics Add-on,Inbound,2024-02-26,2024-04-28
+D50695,Analytics Add-on Deal 695,C1185,P10354,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Outbound,2025-09-29,2025-11-26
+D50696,Implementation Deal 696,C1079,P10129,Proposal,2000.0,0.5,1000.0,Implementation,Outbound,2023-11-27,2024-03-14
+D50697,Implementation Deal 697,C1198,P10310,Qualified,2000.0,0.3,600.0,Implementation,Outbound,2024-02-01,2024-03-24
+D50698,AI Module Deal 698,C1014,P10514,Qualified,2000.0,0.3,600.0,AI Module,Inbound,2023-09-12,2023-10-14
+D50699,AI Module Deal 699,C1036,P10447,Negotiation,2000.0,0.7,1400.0,AI Module,Inbound,2025-10-03,2025-12-16
+D50700,Implementation Deal 700,C1064,P10126,Negotiation,2000.0,0.7,1400.0,Implementation,Outbound,2023-07-22,2023-08-28
+D50701,Premium Support Deal 701,C1070,P10214,Closed Lost,2000.0,0.0,0.0,Premium Support,Outbound,2023-11-24,2024-03-03
+D50702,AI Module Deal 702,C1175,P10320,Negotiation,2000.0,0.7,1400.0,AI Module,Marketplace,2024-02-04,2024-04-02
+D50703,Premium Support Deal 703,C1075,P10022,Proposal,2000.0,0.5,1000.0,Premium Support,Referral,2023-07-27,2023-08-27
+D50704,Implementation Deal 704,C1024,P10362,New,2000.0,0.05,100.0,Implementation,Outbound,2023-12-13,2024-03-01
+D50705,AI Module Deal 705,C1050,P10386,New,2000.0,0.05,100.0,AI Module,Inbound,2024-06-17,2024-09-19
+D50706,Analytics Add-on Deal 706,C1151,P10348,New,2000.0,0.05,100.0,Analytics Add-on,Inbound,2023-08-12,2023-09-30
+D50707,Implementation Deal 707,C1006,P10103,Proposal,2000.0,0.5,1000.0,Implementation,Outbound,2023-05-03,2023-07-23
+D50708,AI Module Deal 708,C1003,P10544,Negotiation,2000.0,0.7,1400.0,AI Module,Partner,2024-06-02,2024-09-24
+D50709,Premium Support Deal 709,C1092,P10424,Qualified,2000.0,0.3,600.0,Premium Support,Outbound,2024-03-11,2024-05-16
+D50710,Premium Support Deal 710,C1061,P10228,New,2000.0,0.05,100.0,Premium Support,Outbound,2023-11-14,2024-02-23
+D50711,AI Module Deal 711,C1056,P10025,Qualified,2000.0,0.3,600.0,AI Module,Event,2023-08-10,2023-10-05
+D50712,Premium Support Deal 712,C1015,P10236,Closed Lost,2000.0,0.0,0.0,Premium Support,Event,2023-02-24,2023-07-11
+D50713,AI Module Deal 713,C1029,P10146,Proposal,2000.0,0.5,1000.0,AI Module,Inbound,2024-10-20,2024-11-24
+D50714,AI Module Deal 714,C1157,P10047,Negotiation,2000.0,0.7,1400.0,AI Module,Inbound,2023-07-03,2023-09-30
+D50715,Premium Support Deal 715,C1013,P10395,Negotiation,2000.0,0.7,1400.0,Premium Support,Outbound,2023-07-18,2023-09-30
+D50716,Core Platform Deal 716,C1081,P10164,Closed Lost,2000.0,0.0,0.0,Core Platform,Outbound,2023-07-19,2023-10-24
+D50717,Analytics Add-on Deal 717,C1184,P10156,Negotiation,2000.0,0.7,1400.0,Analytics Add-on,Marketplace,2024-07-09,2024-08-25
+D50718,Implementation Deal 718,C1033,P10507,Negotiation,2000.0,0.7,1400.0,Implementation,Inbound,2025-02-01,2025-05-06
+D50719,Analytics Add-on Deal 719,C1159,P10512,Discovery,2000.0,0.15,300.0,Analytics Add-on,Inbound,2023-07-24,2023-09-16
+D50720,Implementation Deal 720,C1020,P10224,New,2000.0,0.05,100.0,Implementation,Event,2023-06-19,2023-08-14
+D50721,Implementation Deal 721,C1150,P10523,Qualified,2000.0,0.3,600.0,Implementation,Referral,2023-10-25,2023-11-30
+D50722,Analytics Add-on Deal 722,C1022,P10255,New,2000.0,0.05,100.0,Analytics Add-on,Marketplace,2023-08-20,2023-11-01
+D50723,AI Module Deal 723,C1058,P10178,Closed Lost,2000.0,0.0,0.0,AI Module,Outbound,2023-06-10,2023-10-08
+D50724,Premium Support Deal 724,C1194,P10264,Discovery,2000.0,0.15,300.0,Premium Support,Outbound,2024-09-29,2024-11-26
+D50725,Core Platform Deal 725,C1147,P10459,Negotiation,2000.0,0.7,1400.0,Core Platform,Inbound,2024-04-30,2024-07-12
+D50726,Core Platform Deal 726,C1095,P10558,Qualified,2000.0,0.3,600.0,Core Platform,Inbound,2023-05-09,2023-07-13
+D50727,Core Platform Deal 727,C1019,P10322,Discovery,2000.0,0.15,300.0,Core Platform,Outbound,2024-01-28,2024-03-16
+D50728,Analytics Add-on Deal 728,C1164,P10290,Closed Lost,2000.0,0.0,0.0,Analytics Add-on,Outbound,2024-01-09,2024-01-29
+D50729,Analytics Add-on Deal 729,C1018,P10073,Qualified,2000.0,0.3,600.0,Analytics Add-on,Inbound,2024-05-12,2024-07-05
+D50730,AI Module Deal 730,C1189,P10072,Qualified,2000.0,0.3,600.0,AI Module,Event,2023-05-17,2023-07-16
+D50731,Core Platform Deal 731,C1106,P10186,New,2000.0,0.05,100.0,Core Platform,Inbound,2024-09-04,2024-10-12
+D50732,AI Module Deal 732,C1192,P10108,Proposal,2000.0,0.5,1000.0,AI Module,Referral,2023-10-08,2024-01-29
+D50733,Core Platform Deal 733,C1079,P10129,Discovery,2000.0,0.15,300.0,Core Platform,Inbound,2024-04-09,2024-07-21
+D50734,Analytics Add-on Deal 734,C1157,P10342,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Partner,2023-06-09,2023-08-14
+D50735,Premium Support Deal 735,C1033,P10507,Proposal,2000.0,0.5,1000.0,Premium Support,Inbound,2023-08-23,2023-10-18
+D50736,Premium Support Deal 736,C1017,P10043,Proposal,2000.0,0.5,1000.0,Premium Support,Referral,2023-07-26,2023-09-06
+D50737,Premium Support Deal 737,C1074,P10184,Negotiation,2000.0,0.7,1400.0,Premium Support,Inbound,2023-03-30,2023-06-08
+D50738,Premium Support Deal 738,C1167,P10563,Qualified,2000.0,0.3,600.0,Premium Support,Outbound,2023-06-12,2023-09-15
+D50739,Implementation Deal 739,C1166,P10592,Discovery,2000.0,0.15,300.0,Implementation,Referral,2023-07-19,2023-11-10
+D50740,Core Platform Deal 740,C1199,P10454,Negotiation,2000.0,0.7,1400.0,Core Platform,Inbound,2023-10-23,2023-12-15
+D50741,Premium Support Deal 741,C1190,P10383,Discovery,2000.0,0.15,300.0,Premium Support,Inbound,2024-04-24,2024-07-06
+D50742,Implementation Deal 742,C1016,P10110,Qualified,2000.0,0.3,600.0,Implementation,Partner,2024-09-03,2024-12-01
+D50743,Implementation Deal 743,C1018,P10367,Qualified,2000.0,0.3,600.0,Implementation,Event,2024-06-26,2024-08-03
+D50744,Implementation Deal 744,C1071,P10067,Negotiation,2000.0,0.7,1400.0,Implementation,Inbound,2024-07-20,2024-08-20
+D50745,AI Module Deal 745,C1125,P10518,Qualified,2000.0,0.3,600.0,AI Module,Inbound,2024-12-07,2025-03-02
+D50746,AI Module Deal 746,C1103,P10524,Qualified,2000.0,0.3,600.0,AI Module,Inbound,2023-12-07,2024-02-04
+D50747,Implementation Deal 747,C1034,P10344,Proposal,2000.0,0.5,1000.0,Implementation,Inbound,2024-07-31,2024-09-20
+D50748,Premium Support Deal 748,C1086,P10021,Proposal,2000.0,0.5,1000.0,Premium Support,Marketplace,2023-08-27,2023-12-09
+D50749,Core Platform Deal 749,C1159,P10049,New,2000.0,0.05,100.0,Core Platform,Outbound,2023-11-23,2024-03-12
+D50750,Analytics Add-on Deal 750,C1075,P10022,Qualified,2000.0,0.3,600.0,Analytics Add-on,Outbound,2023-11-10,2023-12-22
+D50751,AI Module Deal 751,C1090,P10331,Proposal,2000.0,0.5,1000.0,AI Module,Marketplace,2024-02-22,2024-06-01
+D50752,Premium Support Deal 752,C1087,P10478,Closed Lost,2000.0,0.0,0.0,Premium Support,Outbound,2023-11-07,2023-12-07
+D50753,Premium Support Deal 753,C1010,P10057,Proposal,2000.0,0.5,1000.0,Premium Support,Outbound,2023-07-04,2023-09-16
+D50754,Analytics Add-on Deal 754,C1093,P10244,Qualified,2000.0,0.3,600.0,Analytics Add-on,Outbound,2023-08-18,2023-11-20
+D50755,Analytics Add-on Deal 755,C1149,P10016,Discovery,2000.0,0.15,300.0,Analytics Add-on,Outbound,2023-10-04,2023-11-13
+D50756,Premium Support Deal 756,C1199,P10454,Closed Won,2000.0,1.0,2000.0,Premium Support,Outbound,2023-03-24,2023-06-16
+D50757,Analytics Add-on Deal 757,C1132,P10407,Negotiation,2000.0,0.7,1400.0,Analytics Add-on,Inbound,2024-10-28,2024-12-16
+D50758,Premium Support Deal 758,C1117,P10062,Discovery,2000.0,0.15,300.0,Premium Support,Inbound,2024-01-14,2024-04-15
+D50759,Analytics Add-on Deal 759,C1082,P10414,Discovery,2000.0,0.15,300.0,Analytics Add-on,Inbound,2024-02-27,2024-06-25
+D50760,Analytics Add-on Deal 760,C1006,P10471,Proposal,2000.0,0.5,1000.0,Analytics Add-on,Inbound,2024-06-05,2024-07-16
+D50761,Premium Support Deal 761,C1015,P10236,Discovery,2000.0,0.15,300.0,Premium Support,Outbound,2024-06-03,2024-09-02
+D50762,Implementation Deal 762,C1015,P10236,Discovery,2000.0,0.15,300.0,Implementation,Outbound,2023-07-30,2023-10-09
+D50763,Premium Support Deal 763,C1174,P10423,New,2000.0,0.05,100.0,Premium Support,Outbound,2024-03-22,2024-07-12
+D50764,Core Platform Deal 764,C1011,P10435,Discovery,2000.0,0.15,300.0,Core Platform,Inbound,2024-03-28,2024-07-04
+D50765,Analytics Add-on Deal 765,C1035,P10227,Qualified,2000.0,0.3,600.0,Analytics Add-on,Outbound,2023-11-20,2024-02-15
+D50766,AI Module Deal 766,C1020,P10224,Proposal,2000.0,0.5,1000.0,AI Module,Inbound,2023-06-22,2023-07-26
+D50767,Analytics Add-on Deal 767,C1185,P10220,Discovery,2000.0,0.15,300.0,Analytics Add-on,Outbound,2024-01-28,2024-03-24
+D50768,Core Platform Deal 768,C1177,P10251,Discovery,2000.0,0.15,300.0,Core Platform,Referral,2025-05-06,2025-07-02
+D50769,AI Module Deal 769,C1016,P10495,Discovery,2000.0,0.15,300.0,AI Module,Inbound,2023-10-09,2023-12-03
+D50770,AI Module Deal 770,C1032,P10046,Qualified,2009.0,0.3,602.7,AI Module,Referral,2023-10-20,2024-01-06
+D50771,Premium Support Deal 771,C1042,P10434,Discovery,2000.0,0.15,300.0,Premium Support,Referral,2024-01-12,2024-03-02
+D50772,Implementation Deal 772,C1139,P10252,Qualified,2000.0,0.3,600.0,Implementation,Inbound,2024-09-08,2024-10-08
+D50773,Premium Support Deal 773,C1027,P10287,Proposal,2000.0,0.5,1000.0,Premium Support,Inbound,2023-04-01,2023-06-27
+D50774,AI Module Deal 774,C1154,P10273,New,2000.0,0.05,100.0,AI Module,Marketplace,2025-01-18,2025-05-06
+D50775,AI Module Deal 775,C1159,P10049,New,2000.0,0.05,100.0,AI Module,Inbound,2023-03-23,2023-06-15
+D50776,Implementation Deal 776,C1067,P10363,New,2000.0,0.05,100.0,Implementation,Partner,2025-06-05,2025-09-23
+D50777,Analytics Add-on Deal 777,C1142,P10334,Qualified,2000.0,0.3,600.0,Analytics Add-on,Outbound,2023-12-19,2024-02-12
+D50778,Implementation Deal 778,C1094,P10333,Negotiation,2000.0,0.7,1400.0,Implementation,Inbound,2023-05-31,2023-09-21
+D50779,Premium Support Deal 779,C1189,P10559,New,2000.0,0.05,100.0,Premium Support,Inbound,2023-10-05,2023-11-28
+D50780,Analytics Add-on Deal 780,C1062,P10591,Closed Lost,2000.0,0.0,0.0,Analytics Add-on,Outbound,2023-03-06,2023-06-05
+D50781,Premium Support Deal 781,C1172,P10267,New,2000.0,0.05,100.0,Premium Support,Outbound,2023-09-27,2023-11-28
+D50782,Implementation Deal 782,C1002,P10356,Negotiation,2000.0,0.7,1400.0,Implementation,Outbound,2023-11-08,2024-03-05
+D50783,Analytics Add-on Deal 783,C1106,P10068,Qualified,2000.0,0.3,600.0,Analytics Add-on,Event,2024-03-15,2024-06-24
+D50784,Implementation Deal 784,C1056,P10147,Proposal,2000.0,0.5,1000.0,Implementation,Partner,2024-01-21,2024-04-28
+D50785,Core Platform Deal 785,C1000,P10289,Qualified,2000.0,0.3,600.0,Core Platform,Inbound,2023-07-12,2023-08-16
+D50786,AI Module Deal 786,C1103,P10524,Qualified,2000.0,0.3,600.0,AI Module,Partner,2023-12-15,2024-02-05
+D50787,Analytics Add-on Deal 787,C1046,P10059,Negotiation,2000.0,0.7,1400.0,Analytics Add-on,Partner,2023-10-27,2023-12-25
+D50788,AI Module Deal 788,C1182,P10467,Negotiation,2000.0,0.7,1400.0,AI Module,Event,2023-05-06,2023-08-21
+D50789,Core Platform Deal 789,C1026,P10321,Qualified,2000.0,0.3,600.0,Core Platform,Outbound,2023-08-29,2023-11-20
+D50790,Analytics Add-on Deal 790,C1126,P10550,New,2000.0,0.05,100.0,Analytics Add-on,Referral,2024-04-03,2024-07-28
+D50791,AI Module Deal 791,C1147,P10428,New,2000.0,0.05,100.0,AI Module,Outbound,2024-01-09,2024-02-18
+D50792,AI Module Deal 792,C1190,P10383,Negotiation,2000.0,0.7,1400.0,AI Module,Outbound,2023-05-24,2023-07-23
+D50793,Analytics Add-on Deal 793,C1047,P10375,Qualified,2000.0,0.3,600.0,Analytics Add-on,Marketplace,2023-11-16,2023-12-21
+D50794,AI Module Deal 794,C1127,P10150,Qualified,2000.0,0.3,600.0,AI Module,Inbound,2023-05-28,2023-07-07
+D50795,AI Module Deal 795,C1031,P10595,Proposal,2000.0,0.5,1000.0,AI Module,Inbound,2023-10-02,2024-01-16
+D50796,Analytics Add-on Deal 796,C1060,P10010,Negotiation,2000.0,0.7,1400.0,Analytics Add-on,Event,2023-09-24,2023-11-04
+D50797,AI Module Deal 797,C1029,P10146,Proposal,2000.0,0.5,1000.0,AI Module,Inbound,2023-12-19,2024-03-23
+D50798,AI Module Deal 798,C1109,P10526,Negotiation,2000.0,0.7,1400.0,AI Module,Event,2023-11-28,2024-02-18
+D50799,Premium Support Deal 799,C1016,P10096,Negotiation,2000.0,0.7,1400.0,Premium Support,Referral,2023-05-29,2023-08-02

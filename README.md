@@ -33,6 +33,55 @@ WIP
 
 ---
 
+### 🧪 Synthetic CRM Dataset
+
+This repository includes a fully synthetic CRM dataset for demo and testing purposes (no PII, no production data).
+
+**Generate locally**
+```bash
+python -m venv .venv && source .venv/bin/activate  # or .venv\Scripts\activate on Windows
+pip install -r requirements.txt
+python scripts/create_crm_dataset.py
+```
+
+**What gets created**
+- `data/sample/companies_sample.csv` (~200 companies)
+- `data/sample/contacts_sample.csv` (~600 contacts)
+- `data/sample/deals_sample.csv` (~800 deals with weighted revenue)
+
+**Dataset features**
+- Realistic distributions (industries, company sizes, deal stages, sources)
+- Pre-calculated weighted amounts (amount × probability)
+- Temporal data spanning 2023-2025
+- Foreign key relationships (contact → company, deal → company/contact)
+
+**How to use**
+
+1. **Import to HubSpot Developer Account** (optional)
+   - Go to Contacts → Import in HubSpot UI
+   - Select "Multiple files with associations"
+   - Map CSV columns to HubSpot properties
+   - Use `company_id` and `contact_id` for association linking
+
+2. **Load to BigQuery Sandbox** (free tier)
+   ```bash
+   # After generating CSVs, load to BigQuery using the loader script
+   # (Requires GCP project and service account - see docs/setup.md)
+   python src/load_to_bigquery.py
+   ```
+
+3. **Run example SQL queries**
+   ```bash
+   # Replace {{PROJECT}} and {{DATASET}} with your values
+   # Example: revops-lab.hubspot_analytics
+   bq query < sql/metrics_yoy_weighted_revenue.sql
+   ```
+
+**Schema reference**
+See `sql/schema.sql` for the BigQuery table schema definitions.
+
+---
+
 ### ⚙️ Tools & Stack
 - **Python** (pandas, requests, SQLAlchemy)
 - **APIs:** HubSpot, 
