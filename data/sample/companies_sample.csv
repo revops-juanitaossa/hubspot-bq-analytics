@@ -1,201 +1,201 @@
 company_id,company_name,industry,company_size,country,state,domain,created_at
-C1000,Acme 0,Manufacturing,11-50,DE,NY,company0.example.com,2024-02-21
-C1001,Acme 1,EdTech,501-1000,DE,MA,company1.example.com,2024-04-08
-C1002,Acme 2,Retail,201-500,UK,NY,company2.example.com,2024-04-14
-C1003,Acme 3,LegalTech,11-50,DE,NY,company3.example.com,2023-10-12
-C1004,Acme 4,Manufacturing,51-200,UK,NY,company4.example.com,2024-03-23
-C1005,Acme 5,Transportation,201-500,US,TX,company5.example.com,2024-03-03
-C1006,Acme 6,Healthcare,501-1000,US,NY,company6.example.com,2023-08-29
-C1007,Acme 7,Manufacturing,11-50,US,IL,company7.example.com,2024-02-23
-C1008,Acme 8,Retail,11-50,US,CO,company8.example.com,2023-09-27
-C1009,Acme 9,LegalTech,201-500,US,MA,company9.example.com,2024-03-30
-C1010,Acme 10,EdTech,501-1000,UK,CA,company10.example.com,2025-03-19
-C1011,Acme 11,Retail,11-50,US,NC,company11.example.com,2023-09-06
-C1012,Acme 12,Retail,1-10,UK,WA,company12.example.com,2023-02-16
-C1013,Acme 13,Healthcare,1000+,US,FL,company13.example.com,2024-12-17
-C1014,Acme 14,InsurTech,11-50,UK,TX,company14.example.com,2024-04-19
-C1015,Acme 15,LegalTech,51-200,US,CA,company15.example.com,2023-02-15
-C1016,Acme 16,Fintech,501-1000,US,PA,company16.example.com,2023-02-18
-C1017,Acme 17,Retail,201-500,US,IL,company17.example.com,2024-11-21
-C1018,Acme 18,InsurTech,201-500,UK,FL,company18.example.com,2023-06-26
-C1019,Acme 19,Fintech,11-50,US,NC,company19.example.com,2024-03-07
-C1020,Acme 20,LegalTech,51-200,AU,CA,company20.example.com,2024-02-28
-C1021,Acme 21,SaaS,201-500,US,FL,company21.example.com,2025-01-11
-C1022,Acme 22,Transportation,11-50,US,CA,company22.example.com,2024-07-04
-C1023,Acme 23,InsurTech,11-50,IN,IL,company23.example.com,2024-04-28
-C1024,Acme 24,Energy,1000+,US,NC,company24.example.com,2023-11-06
-C1025,Acme 25,SaaS,51-200,US,PA,company25.example.com,2025-04-13
-C1026,Acme 26,Transportation,11-50,UK,NY,company26.example.com,2023-02-20
-C1027,Acme 27,Healthcare,1000+,UK,MA,company27.example.com,2024-04-16
-C1028,Acme 28,Manufacturing,1000+,CA,PA,company28.example.com,2026-12-03
-C1029,Acme 29,EdTech,51-200,US,NY,company29.example.com,2023-12-24
-C1030,Acme 30,Energy,501-1000,US,TX,company30.example.com,2024-10-19
-C1031,Acme 31,Healthcare,11-50,UK,CO,company31.example.com,2025-06-12
-C1032,Acme 32,LegalTech,11-50,FR,WA,company32.example.com,2023-05-21
-C1033,Acme 33,Healthcare,201-500,UK,WA,company33.example.com,2023-07-24
-C1034,Acme 34,Manufacturing,501-1000,US,MA,company34.example.com,2024-05-08
-C1035,Acme 35,LegalTech,501-1000,UK,NC,company35.example.com,2023-12-30
-C1036,Acme 36,Energy,51-200,CA,IL,company36.example.com,2024-06-05
-C1037,Acme 37,Manufacturing,501-1000,US,NC,company37.example.com,2023-06-19
-C1038,Acme 38,Fintech,501-1000,US,IL,company38.example.com,2023-08-04
-C1039,Acme 39,EdTech,1000+,US,NC,company39.example.com,2024-10-10
-C1040,Acme 40,Energy,201-500,US,CO,company40.example.com,2023-08-01
-C1041,Acme 41,Fintech,201-500,US,TX,company41.example.com,2023-08-21
-C1042,Acme 42,Transportation,51-200,US,TX,company42.example.com,2023-05-14
-C1043,Acme 43,Energy,11-50,US,NY,company43.example.com,2023-05-30
-C1044,Acme 44,Transportation,1000+,US,FL,company44.example.com,2024-11-10
-C1045,Acme 45,LegalTech,1000+,IN,TX,company45.example.com,2023-07-22
-C1046,Acme 46,Fintech,11-50,DE,TX,company46.example.com,2023-06-22
-C1047,Acme 47,EdTech,11-50,US,PA,company47.example.com,2024-01-06
-C1048,Acme 48,Manufacturing,51-200,IN,PA,company48.example.com,2023-11-04
-C1049,Acme 49,Retail,51-200,UK,NY,company49.example.com,2024-05-20
-C1050,Acme 50,Healthcare,1000+,US,FL,company50.example.com,2023-08-29
-C1051,Acme 51,SaaS,11-50,US,MA,company51.example.com,2023-12-03
-C1052,Acme 52,EdTech,1-10,US,PA,company52.example.com,2023-05-19
-C1053,Acme 53,Fintech,51-200,US,MA,company53.example.com,2024-01-13
-C1054,Acme 54,Retail,11-50,UK,CA,company54.example.com,2023-07-18
-C1055,Acme 55,EdTech,11-50,UK,PA,company55.example.com,2024-06-16
-C1056,Acme 56,Fintech,201-500,US,CO,company56.example.com,2024-02-20
-C1057,Acme 57,InsurTech,201-500,AU,FL,company57.example.com,2023-11-19
-C1058,Acme 58,InsurTech,11-50,CA,NY,company58.example.com,2023-12-09
-C1059,Acme 59,Transportation,51-200,US,CA,company59.example.com,2024-08-19
-C1060,Acme 60,EdTech,51-200,AU,FL,company60.example.com,2023-06-27
-C1061,Acme 61,InsurTech,51-200,IN,CO,company61.example.com,2023-04-07
-C1062,Acme 62,Fintech,11-50,IN,FL,company62.example.com,2023-08-28
-C1063,Acme 63,Transportation,51-200,US,CO,company63.example.com,2023-02-28
-C1064,Acme 64,Fintech,1000+,CA,CO,company64.example.com,2024-01-19
-C1065,Acme 65,Transportation,51-200,US,MA,company65.example.com,2024-08-30
-C1066,Acme 66,EdTech,1000+,CA,NC,company66.example.com,2025-12-07
-C1067,Acme 67,Retail,51-200,IN,CA,company67.example.com,2025-05-24
-C1068,Acme 68,Manufacturing,11-50,UK,FL,company68.example.com,2023-09-13
-C1069,Acme 69,Energy,51-200,DE,IL,company69.example.com,2024-01-05
-C1070,Acme 70,Retail,201-500,FR,CA,company70.example.com,2023-07-03
-C1071,Acme 71,LegalTech,501-1000,DE,NC,company71.example.com,2024-06-20
-C1072,Acme 72,Fintech,11-50,US,CA,company72.example.com,2024-09-16
-C1073,Acme 73,LegalTech,51-200,US,TX,company73.example.com,2023-02-25
-C1074,Acme 74,Retail,51-200,US,IL,company74.example.com,2026-02-08
-C1075,Acme 75,Transportation,201-500,ES,NC,company75.example.com,2023-12-17
-C1076,Acme 76,Energy,1-10,US,MA,company76.example.com,2023-12-15
-C1077,Acme 77,Energy,1000+,US,FL,company77.example.com,2024-07-06
-C1078,Acme 78,SaaS,51-200,US,WA,company78.example.com,2023-11-19
-C1079,Acme 79,Energy,11-50,UK,NC,company79.example.com,2023-11-29
-C1080,Acme 80,Manufacturing,501-1000,FR,NY,company80.example.com,2023-03-31
-C1081,Acme 81,Energy,201-500,ES,FL,company81.example.com,2023-06-23
-C1082,Acme 82,Retail,1000+,US,NC,company82.example.com,2024-04-19
-C1083,Acme 83,SaaS,11-50,AU,TX,company83.example.com,2024-02-25
-C1084,Acme 84,Retail,51-200,UK,WA,company84.example.com,2024-10-31
-C1085,Acme 85,Retail,51-200,US,TX,company85.example.com,2024-06-30
-C1086,Acme 86,Healthcare,1000+,CA,WA,company86.example.com,2024-07-14
-C1087,Acme 87,SaaS,1-10,US,NY,company87.example.com,2023-08-19
-C1088,Acme 88,Retail,11-50,US,FL,company88.example.com,2023-08-24
-C1089,Acme 89,Healthcare,11-50,CA,MA,company89.example.com,2024-07-17
-C1090,Acme 90,Healthcare,11-50,US,TX,company90.example.com,2023-09-11
-C1091,Acme 91,SaaS,51-200,US,TX,company91.example.com,2024-02-26
-C1092,Acme 92,LegalTech,11-50,US,CO,company92.example.com,2023-12-20
-C1093,Acme 93,Transportation,11-50,US,WA,company93.example.com,2023-06-14
-C1094,Acme 94,Manufacturing,501-1000,US,PA,company94.example.com,2023-11-04
-C1095,Acme 95,Transportation,1000+,UK,FL,company95.example.com,2023-05-03
-C1096,Acme 96,Energy,1-10,CA,WA,company96.example.com,2023-07-08
-C1097,Acme 97,Manufacturing,11-50,CA,CO,company97.example.com,2025-01-24
-C1098,Acme 98,Energy,201-500,DE,CA,company98.example.com,2023-06-05
-C1099,Acme 99,Retail,11-50,CA,WA,company99.example.com,2023-10-06
-C1100,Acme 100,Fintech,11-50,UK,MA,company100.example.com,2024-06-28
-C1101,Acme 101,SaaS,11-50,US,FL,company101.example.com,2024-03-13
-C1102,Acme 102,Manufacturing,11-50,US,CO,company102.example.com,2023-07-13
-C1103,Acme 103,Manufacturing,501-1000,US,CA,company103.example.com,2023-11-16
-C1104,Acme 104,Retail,1-10,US,IL,company104.example.com,2023-08-11
-C1105,Acme 105,LegalTech,201-500,US,CO,company105.example.com,2024-01-21
-C1106,Acme 106,Healthcare,51-200,US,IL,company106.example.com,2024-06-17
-C1107,Acme 107,Retail,11-50,DE,FL,company107.example.com,2023-06-21
-C1108,Acme 108,InsurTech,51-200,IN,TX,company108.example.com,2026-05-08
-C1109,Acme 109,Healthcare,11-50,UK,CO,company109.example.com,2023-10-07
-C1110,Acme 110,SaaS,51-200,US,NY,company110.example.com,2023-09-02
-C1111,Acme 111,Healthcare,1-10,US,IL,company111.example.com,2024-11-29
-C1112,Acme 112,LegalTech,1-10,AU,MA,company112.example.com,2023-10-05
-C1113,Acme 113,Healthcare,51-200,AU,NY,company113.example.com,2024-09-11
-C1114,Acme 114,SaaS,11-50,US,NC,company114.example.com,2024-03-14
-C1115,Acme 115,LegalTech,1-10,UK,NC,company115.example.com,2023-12-13
-C1116,Acme 116,Transportation,11-50,US,CA,company116.example.com,2023-11-07
-C1117,Acme 117,Manufacturing,1-10,US,TX,company117.example.com,2023-05-27
-C1118,Acme 118,Manufacturing,501-1000,US,FL,company118.example.com,2024-01-14
-C1119,Acme 119,Energy,1-10,US,CO,company119.example.com,2023-09-26
-C1120,Acme 120,Transportation,51-200,IN,PA,company120.example.com,2024-02-04
-C1121,Acme 121,Transportation,51-200,UK,MA,company121.example.com,2023-06-05
-C1122,Acme 122,Healthcare,201-500,US,IL,company122.example.com,2023-06-05
-C1123,Acme 123,Manufacturing,11-50,CA,FL,company123.example.com,2023-03-24
-C1124,Acme 124,SaaS,11-50,AU,NY,company124.example.com,2023-07-07
-C1125,Acme 125,EdTech,1000+,IN,NC,company125.example.com,2023-11-02
-C1126,Acme 126,EdTech,501-1000,US,MA,company126.example.com,2023-09-21
-C1127,Acme 127,LegalTech,501-1000,US,PA,company127.example.com,2023-07-27
-C1128,Acme 128,Manufacturing,11-50,US,CO,company128.example.com,2024-04-13
-C1129,Acme 129,Manufacturing,1-10,US,CA,company129.example.com,2024-07-15
-C1130,Acme 130,EdTech,11-50,US,PA,company130.example.com,2024-10-05
-C1131,Acme 131,Manufacturing,51-200,UK,MA,company131.example.com,2024-04-19
-C1132,Acme 132,Healthcare,11-50,US,PA,company132.example.com,2024-10-27
-C1133,Acme 133,InsurTech,501-1000,US,MA,company133.example.com,2024-07-20
-C1134,Acme 134,Fintech,11-50,US,MA,company134.example.com,2023-12-07
-C1135,Acme 135,Transportation,1000+,US,WA,company135.example.com,2023-08-15
-C1136,Acme 136,Energy,51-200,US,IL,company136.example.com,2023-03-11
-C1137,Acme 137,LegalTech,501-1000,US,NC,company137.example.com,2023-09-26
-C1138,Acme 138,InsurTech,11-50,US,WA,company138.example.com,2023-10-11
-C1139,Acme 139,EdTech,51-200,US,CO,company139.example.com,2023-10-18
-C1140,Acme 140,Transportation,201-500,US,WA,company140.example.com,2024-10-28
-C1141,Acme 141,Manufacturing,1-10,UK,TX,company141.example.com,2023-01-29
-C1142,Acme 142,Energy,1-10,US,TX,company142.example.com,2024-06-15
-C1143,Acme 143,Manufacturing,1000+,US,NC,company143.example.com,2023-03-07
-C1144,Acme 144,SaaS,201-500,US,PA,company144.example.com,2023-02-06
-C1145,Acme 145,SaaS,1-10,AU,IL,company145.example.com,2024-10-09
-C1146,Acme 146,Energy,11-50,US,NC,company146.example.com,2023-12-22
-C1147,Acme 147,Energy,51-200,UK,MA,company147.example.com,2024-11-07
-C1148,Acme 148,EdTech,201-500,AU,NY,company148.example.com,2024-04-30
-C1149,Acme 149,Energy,11-50,US,IL,company149.example.com,2024-01-08
-C1150,Acme 150,Healthcare,11-50,FR,IL,company150.example.com,2023-11-13
-C1151,Acme 151,Manufacturing,1-10,UK,MA,company151.example.com,2024-04-07
-C1152,Acme 152,InsurTech,51-200,US,MA,company152.example.com,2023-10-15
-C1153,Acme 153,Retail,201-500,US,CA,company153.example.com,2023-11-12
-C1154,Acme 154,Energy,1-10,CA,NC,company154.example.com,2023-08-12
-C1155,Acme 155,LegalTech,1000+,US,MA,company155.example.com,2023-07-06
-C1156,Acme 156,SaaS,51-200,IN,TX,company156.example.com,2023-10-10
-C1157,Acme 157,Healthcare,11-50,US,CO,company157.example.com,2023-03-18
-C1158,Acme 158,Transportation,1-10,CA,NY,company158.example.com,2023-09-22
-C1159,Acme 159,Retail,11-50,US,NC,company159.example.com,2023-04-09
-C1160,Acme 160,InsurTech,1000+,DE,FL,company160.example.com,2024-04-06
-C1161,Acme 161,Retail,51-200,UK,TX,company161.example.com,2023-10-02
-C1162,Acme 162,Energy,51-200,US,PA,company162.example.com,2023-06-26
-C1163,Acme 163,EdTech,201-500,US,MA,company163.example.com,2023-07-28
-C1164,Acme 164,SaaS,51-200,US,FL,company164.example.com,2024-05-19
-C1165,Acme 165,SaaS,201-500,US,MA,company165.example.com,2024-01-06
-C1166,Acme 166,Transportation,1-10,US,IL,company166.example.com,2024-06-22
-C1167,Acme 167,EdTech,51-200,UK,TX,company167.example.com,2023-10-29
-C1168,Acme 168,Manufacturing,11-50,US,IL,company168.example.com,2023-11-27
-C1169,Acme 169,Fintech,1-10,CA,CA,company169.example.com,2024-04-02
-C1170,Acme 170,Healthcare,11-50,AU,IL,company170.example.com,2023-08-20
-C1171,Acme 171,SaaS,1-10,UK,CA,company171.example.com,2023-09-03
-C1172,Acme 172,LegalTech,1-10,CA,CA,company172.example.com,2023-10-28
-C1173,Acme 173,SaaS,11-50,CA,FL,company173.example.com,2024-03-07
-C1174,Acme 174,Retail,1000+,US,MA,company174.example.com,2024-09-07
-C1175,Acme 175,SaaS,11-50,US,PA,company175.example.com,2024-04-05
-C1176,Acme 176,SaaS,1-10,US,IL,company176.example.com,2025-12-17
-C1177,Acme 177,Fintech,201-500,US,TX,company177.example.com,2023-12-21
-C1178,Acme 178,Fintech,501-1000,US,CA,company178.example.com,2023-11-16
-C1179,Acme 179,InsurTech,11-50,US,MA,company179.example.com,2024-11-04
-C1180,Acme 180,Manufacturing,51-200,FR,NY,company180.example.com,2024-04-18
-C1181,Acme 181,LegalTech,51-200,CA,NC,company181.example.com,2023-10-22
-C1182,Acme 182,SaaS,1-10,US,FL,company182.example.com,2024-08-18
-C1183,Acme 183,SaaS,1000+,US,PA,company183.example.com,2023-08-04
-C1184,Acme 184,Healthcare,501-1000,US,WA,company184.example.com,2023-11-10
-C1185,Acme 185,Fintech,11-50,US,FL,company185.example.com,2024-03-05
-C1186,Acme 186,LegalTech,1-10,US,NY,company186.example.com,2023-10-10
-C1187,Acme 187,Transportation,1000+,DE,NC,company187.example.com,2023-10-04
-C1188,Acme 188,InsurTech,51-200,US,NY,company188.example.com,2023-12-07
-C1189,Acme 189,Manufacturing,51-200,DE,IL,company189.example.com,2023-11-25
-C1190,Acme 190,EdTech,201-500,IN,CA,company190.example.com,2024-07-21
-C1191,Acme 191,Manufacturing,51-200,US,PA,company191.example.com,2024-03-15
-C1192,Acme 192,Retail,1000+,CA,CO,company192.example.com,2025-06-19
-C1193,Acme 193,SaaS,1000+,UK,CA,company193.example.com,2024-08-11
-C1194,Acme 194,InsurTech,501-1000,US,CO,company194.example.com,2023-11-29
-C1195,Acme 195,Retail,51-200,US,NC,company195.example.com,2023-08-26
-C1196,Acme 196,LegalTech,501-1000,CA,MA,company196.example.com,2023-06-17
-C1197,Acme 197,EdTech,201-500,UK,WA,company197.example.com,2024-01-22
-C1198,Acme 198,Fintech,51-200,DE,TX,company198.example.com,2023-07-31
-C1199,Acme 199,InsurTech,1-10,AU,CA,company199.example.com,2023-11-08
+C1000,Fusion Dynamics,Manufacturing,11-50,DE,NY,fusiondynamics.tech,2024-02-21
+C1001,SmartOps,EdTech,501-1000,DE,MA,smartops.com,2024-04-08
+C1002,VertexInfo,Retail,201-500,UK,NY,vertexinfo.ai,2024-04-14
+C1003,NetSphere,LegalTech,11-50,DE,NY,netsphere.io,2023-10-12
+C1004,Quantum Hub,Manufacturing,51-200,UK,NY,quantumhub.io,2024-03-23
+C1005,QuantumNet,Transportation,201-500,US,TX,quantumnet.app,2024-03-03
+C1006,NexusLink,Healthcare,501-1000,US,NY,nexuslink.tech,2023-08-29
+C1007,WaveWorks,Manufacturing,11-50,US,IL,waveworks.ai,2024-02-23
+C1008,ProVentures,Retail,11-50,US,CO,proventures.app,2023-09-27
+C1009,FlowTech,LegalTech,201-500,US,MA,flowtech.io,2024-03-30
+C1010,SphereNet,EdTech,501-1000,UK,CA,spherenet.ai,2025-03-19
+C1011,Fusion AI,Retail,11-50,US,NC,fusionai.tech,2023-09-06
+C1012,Prime Dynamics,Retail,1-10,UK,WA,primedynamics.app,2023-02-16
+C1013,SummitCloud,Healthcare,1000+,US,FL,summitcloud.app,2024-12-17
+C1014,CoreDynamics,InsurTech,11-50,UK,TX,coredynamics.tech,2024-04-19
+C1015,Elevate Innovations,LegalTech,51-200,US,CA,elevate-innovations.co,2023-02-15
+C1016,PulseCloud,Fintech,501-1000,US,PA,pulsecloud.tech,2023-02-18
+C1017,Summit Solutions,Retail,201-500,US,IL,summitsolutions.tech,2024-11-21
+C1018,Vertex Dynamics,InsurTech,201-500,UK,FL,vertexdynamics.app,2023-06-26
+C1019,Sphere Dynamics,Fintech,11-50,US,NC,spheredynamics.co,2024-03-07
+C1020,CatalystData,LegalTech,51-200,AU,CA,catalystdata.co,2024-02-28
+C1021,Sphere Partners,SaaS,201-500,US,FL,spherepartners.ai,2025-01-11
+C1022,Nexus Ventures,Transportation,11-50,US,CA,nexusventures.ai,2024-07-04
+C1023,Summit Labs,InsurTech,11-50,IN,IL,summitlabs.ai,2024-04-28
+C1024,Vertex Partners,Energy,1000+,US,NC,vertexpartners.com,2023-11-06
+C1025,Pulse Ventures,SaaS,51-200,US,PA,pulseventures.ai,2025-04-13
+C1026,FusionWave,Transportation,11-50,UK,NY,fusionwave.com,2023-02-20
+C1027,InfoWave,Healthcare,1000+,UK,MA,infowave.tech,2024-04-16
+C1028,Velocity Innovations,Manufacturing,1000+,CA,PA,velocityinnovations.tech,2026-12-03
+C1029,VertexFlow,EdTech,51-200,US,NY,vertexflow.app,2023-12-24
+C1030,NexusDigi,Energy,501-1000,US,TX,nexusdigi.co,2024-10-19
+C1031,VelocityTech,Healthcare,11-50,UK,CO,velocitytech.tech,2025-06-12
+C1032,FusionCloud,LegalTech,11-50,FR,WA,fusioncloud.ai,2023-05-21
+C1033,Sphere Group,Healthcare,201-500,UK,WA,spheregroup.tech,2023-07-24
+C1034,PulseWave,Manufacturing,501-1000,US,MA,pulsewave.com,2024-05-08
+C1035,OrbitLink,LegalTech,501-1000,UK,NC,orbitlink.ai,2023-12-30
+C1036,Nova Group,Energy,51-200,CA,IL,nova-group.com,2024-06-05
+C1037,Vertex Technologies,Manufacturing,501-1000,US,NC,vertextechnologies.io,2023-06-19
+C1038,VentureNet,Fintech,501-1000,US,IL,venturenet.app,2023-08-04
+C1039,CloudForge,EdTech,1000+,US,NC,cloudforge.co,2024-10-10
+C1040,Quantum Innovations,Energy,201-500,US,CO,quantuminnovations.tech,2023-08-01
+C1041,Nexus Hub,Fintech,201-500,US,TX,nexushub.ai,2023-08-21
+C1042,Catalyst Connect,Transportation,51-200,US,TX,catalyst-connect.co,2023-05-14
+C1043,Nova Partners,Energy,11-50,US,NY,novapartners.ai,2023-05-30
+C1044,Summit Hub,Transportation,1000+,US,FL,summithub.com,2024-11-10
+C1045,Quantum Dynamics,LegalTech,1000+,IN,TX,quantum-dynamics.app,2023-07-22
+C1046,Nexus Innovations,Fintech,11-50,DE,TX,nexusinnovations.ai,2023-06-22
+C1047,Vertex Connect,EdTech,11-50,US,PA,vertexconnect.app,2024-01-06
+C1048,Pulse AI,Manufacturing,51-200,IN,PA,pulseai.ai,2023-11-04
+C1049,TechPulse,Retail,51-200,UK,NY,techpulse.app,2024-05-20
+C1050,Nexus Group,Healthcare,1000+,US,FL,nexus-group.tech,2023-08-29
+C1051,Nexus Solutions,SaaS,11-50,US,MA,nexus-solutions.ai,2023-12-03
+C1052,ConnectAI,EdTech,1-10,US,PA,connectai.app,2023-05-19
+C1053,SphereDigi,Fintech,51-200,US,MA,spheredigi.ai,2024-01-13
+C1054,Pulse Solutions,Retail,11-50,UK,CA,pulsesolutions.app,2023-07-18
+C1055,Vertex Platform,EdTech,11-50,UK,PA,vertexplatform.co,2024-06-16
+C1056,Apex Systems,Fintech,201-500,US,CO,apexsystems.app,2024-02-20
+C1057,Velocity Dynamics,InsurTech,201-500,AU,FL,velocity-dynamics.ai,2023-11-19
+C1058,Nexus Works,InsurTech,11-50,CA,NY,nexusworks.app,2023-12-09
+C1059,Velocity Connect,Transportation,51-200,US,CA,velocity-connect.io,2024-08-19
+C1060,Zenith Analytics,EdTech,51-200,AU,FL,zenithanalytics.app,2023-06-27
+C1061,Quantum Ventures,InsurTech,51-200,IN,CO,quantum-ventures.tech,2023-04-07
+C1062,Prime Labs,Fintech,11-50,IN,FL,primelabs.app,2023-08-28
+C1063,Orbit Works,Transportation,51-200,US,CO,orbitworks.ai,2023-02-28
+C1064,Pulse Platform,Fintech,1000+,CA,CO,pulseplatform.ai,2024-01-19
+C1065,LinkLabs,Transportation,51-200,US,MA,linklabs.io,2024-08-30
+C1066,Quantum Works,EdTech,1000+,CA,NC,quantumworks.co,2025-12-07
+C1067,Velocity AI,Retail,51-200,IN,CA,velocityai.io,2025-05-24
+C1068,HubLogic,Manufacturing,11-50,UK,FL,hublogic.ai,2023-09-13
+C1069,Prime Connect,Energy,51-200,DE,IL,prime-connect.com,2024-01-05
+C1070,CyberNexus,Retail,201-500,FR,CA,cybernexus.tech,2023-07-03
+C1071,Zenith Labs,LegalTech,501-1000,DE,NC,zenith-labs.tech,2024-06-20
+C1072,SummitTech,Fintech,11-50,US,CA,summittech.ai,2024-09-16
+C1073,Prime Ventures,LegalTech,51-200,US,TX,prime-ventures.tech,2023-02-25
+C1074,NexusPro,Retail,51-200,US,IL,nexuspro.co,2026-02-08
+C1075,Sphere Platform,Transportation,201-500,ES,NC,sphereplatform.io,2023-12-17
+C1076,Orbit AI,Energy,1-10,US,MA,orbit-ai.tech,2023-12-15
+C1077,Summit Platform,Energy,1000+,US,FL,summit-platform.io,2024-07-06
+C1078,DataStream,SaaS,51-200,US,WA,datastream.com,2023-11-19
+C1079,NovaFlow,Energy,11-50,UK,NC,novaflow.app,2023-11-29
+C1080,PartnersHub,Manufacturing,501-1000,FR,NY,partnershub.co,2023-03-31
+C1081,Prime Analytics,Energy,201-500,ES,FL,primeanalytics.app,2023-06-23
+C1082,GroupTech,Retail,1000+,US,NC,grouptech.io,2024-04-19
+C1083,SphereLink,SaaS,11-50,AU,TX,spherelink.ai,2024-02-25
+C1084,VelocityDigi,Retail,51-200,UK,WA,velocitydigi.co,2024-10-31
+C1085,Fusion Innovations,Retail,51-200,US,TX,fusion-innovations.io,2024-06-30
+C1086,Pulse Dynamics,Healthcare,1000+,CA,WA,pulsedynamics.tech,2024-07-14
+C1087,Velocity Analytics,SaaS,1-10,US,NY,velocity-analytics.co,2023-08-19
+C1088,Catalyst Group,Retail,11-50,US,FL,catalyst-group.co,2023-08-24
+C1089,Orbit Labs,Healthcare,11-50,CA,MA,orbitlabs.co,2024-07-17
+C1090,OrbitCloud,Healthcare,11-50,US,TX,orbitcloud.io,2023-09-11
+C1091,Apex Dynamics,SaaS,51-200,US,TX,apex-dynamics.io,2024-02-26
+C1092,Orbit Group,LegalTech,11-50,US,CO,orbit-group.com,2023-12-20
+C1093,Nova Hub,Transportation,11-50,US,WA,novahub.ai,2023-06-14
+C1094,Orbit Hub,Manufacturing,501-1000,US,PA,orbithub.com,2023-11-04
+C1095,Quantum Platform,Transportation,1000+,UK,FL,quantum-platform.tech,2023-05-03
+C1096,Zenith Connect,Energy,1-10,CA,WA,zenith-connect.ai,2023-07-08
+C1097,Summit Group,Manufacturing,11-50,CA,CO,summitgroup.io,2025-01-24
+C1098,Summit Innovations,Energy,201-500,DE,CA,summitinnovations.tech,2023-06-05
+C1099,Fusion Systems,Retail,11-50,CA,WA,fusionsystems.co,2023-10-06
+C1100,NexusData,Fintech,11-50,UK,MA,nexusdata.io,2024-06-28
+C1101,LogicFlow,SaaS,11-50,US,FL,logicflow.ai,2024-03-13
+C1102,Orbit Analytics,Manufacturing,11-50,US,CO,orbit-analytics.co,2023-07-13
+C1103,Prime Innovations,Manufacturing,501-1000,US,CA,primeinnovations.tech,2023-11-16
+C1104,Summit Ventures,Retail,1-10,US,IL,summitventures.co,2023-08-11
+C1105,Nova Works,LegalTech,201-500,US,CO,nova-works.ai,2024-01-21
+C1106,SummitNet,Healthcare,51-200,US,IL,summitnet.ai,2024-06-17
+C1107,Elevate Analytics,Retail,11-50,DE,FL,elevate-analytics.app,2023-06-21
+C1108,Prime Technologies,InsurTech,51-200,IN,TX,primetechnologies.io,2026-05-08
+C1109,Catalyst Hub,Healthcare,11-50,UK,CO,catalysthub.ai,2023-10-07
+C1110,Nova Systems,SaaS,51-200,US,NY,nova-systems.co,2023-09-02
+C1111,OrbitTech,Healthcare,1-10,US,IL,orbittech.io,2024-11-29
+C1112,PlatformPro,LegalTech,1-10,AU,MA,platformpro.co,2023-10-05
+C1113,Sphere Systems,Healthcare,51-200,AU,NY,spheresystems.com,2024-09-11
+C1114,Velocity Partners,SaaS,11-50,US,NC,velocity-partners.com,2024-03-14
+C1115,VertexLink,LegalTech,1-10,UK,NC,vertexlink.io,2023-12-13
+C1116,OrbitInfo,Transportation,11-50,US,CA,orbitinfo.app,2023-11-07
+C1117,VertexLogic,Manufacturing,1-10,US,TX,vertexlogic.co,2023-05-27
+C1118,Elevate Hub,Manufacturing,501-1000,US,FL,elevatehub.ai,2024-01-14
+C1119,FusionDigi,Energy,1-10,US,CO,fusiondigi.com,2023-09-26
+C1120,Catalyst Dynamics,Transportation,51-200,IN,PA,catalystdynamics.co,2024-02-04
+C1121,NovaCyber,Transportation,51-200,UK,MA,novacyber.tech,2023-06-05
+C1122,Quantum Technologies,Healthcare,201-500,US,IL,quantumtechnologies.com,2023-06-05
+C1123,Apex Ventures,Manufacturing,11-50,CA,FL,apex-ventures.co,2023-03-24
+C1124,Sphere Works,SaaS,11-50,AU,NY,sphereworks.com,2023-07-07
+C1125,Nova Analytics,EdTech,1000+,IN,NC,novaanalytics.tech,2023-11-02
+C1126,Prime Hub,EdTech,501-1000,US,MA,primehub.io,2023-09-21
+C1127,Vertex AI,LegalTech,501-1000,US,PA,vertexai.com,2023-07-27
+C1128,Sphere Ventures,Manufacturing,11-50,US,CO,sphereventures.io,2024-04-13
+C1129,Zenith Group,Manufacturing,1-10,US,CA,zenithgroup.io,2024-07-15
+C1130,FusionFlow,EdTech,11-50,US,PA,fusionflow.com,2024-10-05
+C1131,Quantum Systems,Manufacturing,51-200,UK,MA,quantumsystems.ai,2024-04-19
+C1132,Elevate Platform,Healthcare,11-50,US,PA,elevateplatform.tech,2024-10-27
+C1133,FusionInfo,InsurTech,501-1000,US,MA,fusioninfo.tech,2024-07-20
+C1134,Orbit Dynamics,Fintech,11-50,US,MA,orbitdynamics.co,2023-12-07
+C1135,Vertex Labs,Transportation,1000+,US,WA,vertex-labs.com,2023-08-15
+C1136,CatalystSmart,Energy,51-200,US,IL,catalystsmart.ai,2023-03-11
+C1137,CatalystSoft,LegalTech,501-1000,US,NC,catalystsoft.com,2023-09-26
+C1138,ElevateSoft,InsurTech,11-50,US,WA,elevatesoft.com,2023-10-11
+C1139,Nexus Connect,EdTech,51-200,US,CO,nexusconnect.app,2023-10-18
+C1140,Zenith Innovations,Transportation,201-500,US,WA,zenithinnovations.com,2024-10-28
+C1141,Vertex Analytics,Manufacturing,1-10,UK,TX,vertex-analytics.app,2023-01-29
+C1142,Apex Works,Energy,1-10,US,TX,apex-works.io,2024-06-15
+C1143,Zenith Partners,Manufacturing,1000+,US,NC,zenithpartners.tech,2023-03-07
+C1144,Vertex Group,SaaS,201-500,US,PA,vertexgroup.app,2023-02-06
+C1145,Apex AI,SaaS,1-10,AU,IL,apexai.app,2024-10-09
+C1146,Vertex Works,Energy,11-50,US,NC,vertexworks.app,2023-12-22
+C1147,Elevate Systems,Energy,51-200,UK,MA,elevatesystems.io,2024-11-07
+C1148,Pulse Innovations,EdTech,201-500,AU,NY,pulse-innovations.com,2024-04-30
+C1149,Catalyst Ventures,Energy,11-50,US,IL,catalyst-ventures.co,2024-01-08
+C1150,VelocityData,Healthcare,11-50,FR,IL,velocitydata.io,2023-11-13
+C1151,Catalyst Labs,Manufacturing,1-10,UK,MA,catalystlabs.io,2024-04-07
+C1152,Orbit Ventures,InsurTech,51-200,US,MA,orbit-ventures.ai,2023-10-15
+C1153,Elevate Technologies,Retail,201-500,US,CA,elevate-technologies.tech,2023-11-12
+C1154,Elevate Connect,Energy,1-10,CA,NC,elevateconnect.tech,2023-08-12
+C1155,Apex Labs,LegalTech,1000+,US,MA,apexlabs.com,2023-07-06
+C1156,Summit AI,SaaS,51-200,IN,TX,summit-ai.io,2023-10-10
+C1157,Nova Platform,Healthcare,11-50,US,CO,novaplatform.com,2023-03-18
+C1158,Pulse Partners,Transportation,1-10,CA,NY,pulse-partners.ai,2023-09-22
+C1159,Nexus Systems,Retail,11-50,US,NC,nexussystems.ai,2023-04-09
+C1160,CatalystPro,InsurTech,1000+,DE,FL,catalystpro.co,2024-04-06
+C1161,Fusion Works,Retail,51-200,UK,TX,fusion-works.co,2023-10-02
+C1162,Sphere Innovations,Energy,51-200,US,PA,sphereinnovations.io,2023-06-26
+C1163,Apex Analytics,EdTech,201-500,US,MA,apexanalytics.co,2023-07-28
+C1164,Zenith Works,SaaS,51-200,US,FL,zenithworks.tech,2024-05-19
+C1165,Catalyst Solutions,SaaS,201-500,US,MA,catalystsolutions.com,2024-01-06
+C1166,VertexPro,Transportation,1-10,US,IL,vertexpro.com,2024-06-22
+C1167,Summit Technologies,EdTech,51-200,UK,TX,summittechnologies.io,2023-10-29
+C1168,Summit Connect,Manufacturing,11-50,US,IL,summitconnect.ai,2023-11-27
+C1169,Elevate Solutions,Fintech,1-10,CA,CA,elevatesolutions.ai,2024-04-02
+C1170,NovaSmart,Healthcare,11-50,AU,IL,novasmart.ai,2023-08-20
+C1171,Nova Dynamics,SaaS,1-10,UK,CA,novadynamics.app,2023-09-03
+C1172,Apex Innovations,LegalTech,1-10,CA,CA,apexinnovations.app,2023-10-28
+C1173,Prime Works,SaaS,11-50,CA,FL,primeworks.co,2024-03-07
+C1174,Pulse Analytics,Retail,1000+,US,MA,pulseanalytics.ai,2024-09-07
+C1175,ZenithCyber,SaaS,11-50,US,PA,zenithcyber.co,2024-04-05
+C1176,Quantum AI,SaaS,1-10,US,IL,quantumai.com,2025-12-17
+C1177,Prime Platform,Fintech,201-500,US,TX,primeplatform.app,2023-12-21
+C1178,Orbit Technologies,Fintech,501-1000,US,CA,orbittechnologies.tech,2023-11-16
+C1179,SummitFlow,InsurTech,11-50,US,MA,summitflow.app,2024-11-04
+C1180,Orbit Systems,Manufacturing,51-200,FR,NY,orbitsystems.com,2024-04-18
+C1181,ZenithDigi,LegalTech,51-200,CA,NC,zenithdigi.tech,2023-10-22
+C1182,CatalystNet,SaaS,1-10,US,FL,catalystnet.co,2024-08-18
+C1183,Quantum Analytics,SaaS,1000+,US,PA,quantumanalytics.com,2023-08-04
+C1184,AnalyticsPrime,Healthcare,501-1000,US,WA,analyticsprime.app,2023-11-10
+C1185,Apex Group,Fintech,11-50,US,FL,apexgroup.co,2024-03-05
+C1186,PrimeInfo,LegalTech,1-10,US,NY,primeinfo.com,2023-10-10
+C1187,Zenith Ventures,Transportation,1000+,DE,NC,zenithventures.app,2023-10-04
+C1188,Elevate AI,InsurTech,51-200,US,NY,elevateai.ai,2023-12-07
+C1189,Summit Systems,Manufacturing,51-200,DE,IL,summitsystems.com,2023-11-25
+C1190,Pulse Technologies,EdTech,201-500,IN,CA,pulsetechnologies.tech,2024-07-21
+C1191,Apex Platform,Manufacturing,51-200,US,PA,apexplatform.ai,2024-03-15
+C1192,Fusion Hub,Retail,1000+,CA,CO,fusionhub.io,2025-06-19
+C1193,ZenithSoft,SaaS,1000+,UK,CA,zenithsoft.com,2024-08-11
+C1194,Apex Partners,InsurTech,501-1000,US,CO,apex-partners.co,2023-11-29
+C1195,Elevate Ventures,Retail,51-200,US,NC,elevateventures.tech,2023-08-26
+C1196,SummitCore,LegalTech,501-1000,CA,MA,summitcore.ai,2023-06-17
+C1197,Elevate Group,EdTech,201-500,UK,WA,elevate-group.io,2024-01-22
+C1198,Zenith Hub,Fintech,51-200,DE,TX,zenith-hub.ai,2023-07-31
+C1199,Prime Partners,InsurTech,1-10,AU,CA,primepartners.co,2023-11-08
